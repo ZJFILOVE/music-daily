@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-11-30",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "围庄",
+      "artist": "生祥乐队",
+      "album": "围庄",
+      "canonical_id": "生祥乐队::围庄",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1590089962",
+        "song_id": "1590089962",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今天的 wildcard 来自生祥乐队同名双唱片核心曲目《围庄》，把台湾传统北管月琴、唢呐与现代摇滚编配融为一体，既有泥土力量又有当代锋芒。\n\n金属感十足的电吉他失真与六弦月琴弹拨并行推进，低音贝斯稳重咬合节奏，中后段唢呐与人声呐喊叠出极其震撼的集体合唱氛围。",
+      "listening_cue": "仔细听开篇传统月琴音色与随后压入的摇滚鼓点之间的撞击感，感受民族乐器在现代摇滚声场中的爆发力。"
+    },
+    {
+      "position": 2,
+      "title": "Nakamarra",
+      "artist": "Hiatus Kaiyote",
+      "album": "Tawk Tomahawk",
+      "canonical_id": "Hiatus Kaiyote::Nakamarra",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1692856324",
+        "song_id": "1692856324",
+        "storefront": "cn"
+      },
+      "analysis_summary": "墨尔本灵魂乐团 Hiatus Kaiyote 的成名代表作，以“不规则节拍+超高丝滑度人声”重新定义了新世纪 Neo-Soul 的边界。\n\n主歌看似散漫实则精密咬合的七拍/切分贝斯线、跳跃电钢琴和极具张力的延迟鼓点相互勾连，Nai Palm 声线既慵懒又极具控制力。",
+      "listening_cue": "留意鼓组与贝斯在每次乐句末尾刻意“拖拍后再拉回正拍”的弹性律动，以及后半段合唱声部层层铺开的微醺和声。"
+    },
+    {
+      "position": 3,
+      "title": "Scenery",
+      "artist": "Ryo Fukui",
+      "album": "Scenery",
+      "canonical_id": "Ryo Fukui::Scenery",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1329457877",
+        "song_id": "1329457877",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本自学成才爵士钢琴家福居良 1976 年经典首专同名曲《Scenery》，以毫不炫技却饱满真诚的触键成为无数乐迷心中的深夜爵士启蒙。\n\n开篇钢琴单独铺出沉稳而富有诗意的和弦序曲，随后低音提琴行走贝斯与清脆铙钹切入转为明快硬波普摇摆，节奏紧致而充满呼吸。",
+      "listening_cue": "重点听从自由速度（rubato）前奏瞬间切入三重奏摇摆律动的那一拍，感受钢琴颗粒感十足的右手旋律推进。"
+    },
+    {
+      "position": 4,
+      "title": "A Case of You",
+      "artist": "Joni Mitchell",
+      "album": "Blue",
+      "canonical_id": "Joni Mitchell::A Case of You",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1492263131",
+        "song_id": "1492263131",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Joni Mitchell 1971 年传世专辑《Blue》中最具代表性的作品，以极简原声配器承托出文学级的词曲密度与声乐质感。\n\n全曲几乎仅由她自弹的阿巴拉契亚扬琴（Appalachian dulcimer）与轻柔原声吉他伴奏，干净的泛音结构为极其宽广的高音区清唱留出充沛空间。",
+      "listening_cue": "聆听扬琴反复拨响的金属弦泛音共鸣，以及她在主副歌衔接处极具辨识度的跃升假音转折。"
+    },
+    {
+      "position": 5,
+      "title": "An Ending (Ascent) [From \"For All Mankind\"]",
+      "artist": "布莱恩・伊诺",
+      "album": "Brian Eno - Film Music 1976 ~ 2020",
+      "canonical_id": "布莱恩・伊诺::An Ending (Ascent) [From \"For All Mankind\"]",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1530795855",
+        "song_id": "1530795855",
+        "storefront": "cn"
+      },
+      "analysis_summary": "环境音乐之父 Brian Eno 为阿波罗登月纪录片《For All Mankind》谱写的经典名曲，常被视为描绘浩瀚静谧与人类渺小感最纯粹的声音意象。\n\n彻底摒弃打击乐与节奏骨架，仅由多层温暖的模拟合成器长音和缓缓上行的和声进行缓慢呼吸，宛如在失重轨道俯瞰蓝色行星。",
+      "listening_cue": "闭上眼睛感受每一波合成器音色如潮水般淡入又退去的慢速包络（attack/release），体会无拍号音乐的时间延展感。"
+    }
+  ]
+}
