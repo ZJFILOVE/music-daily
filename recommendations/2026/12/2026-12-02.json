@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-02",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "富士山下 (Live)",
+      "artist": "陈奕迅",
+      "album": "陈奕迅2010 Duo演唱会",
+      "canonical_id": "陈奕迅::富士山下 (Live)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1442967182",
+        "song_id": "1442967182",
+        "storefront": "cn"
+      },
+      "analysis_summary": "陈奕迅 2010 年《Duo》红馆演唱会现场版《富士山下》，相较录音室版本多了现场乐队呼吸与更从容沧桑的声线叙事，极具沉浸感。\n\n钢琴与现场弦乐队先以柔和低吟烘托主歌，随着情绪逐层攀升，鼓组、吉他与台下隐约共鸣接管声场，结尾收放自如的清唱段落尤为动人。",
+      "listening_cue": "留意第二段副歌后半程陈奕迅略微后靠的尾音处理，以及现场弦乐强奏推出去时与他中低音区的精准平衡。"
+    },
+    {
+      "position": 2,
+      "title": "Last Train Home",
+      "artist": "Pat Metheny Group",
+      "album": "Still Life (Talking)",
+      "canonical_id": "Pat Metheny Group::Last Train Home",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1849573939",
+        "song_id": "1849573939",
+        "storefront": "cn"
+      },
+      "analysis_summary": "爵士吉他大师 Pat Metheny 1987 年格莱美获奖专辑名曲《Last Train Home》，用一把电锡塔尔（electric sitar）与稳健鼓刷精准复刻出傍晚列车的节奏诗意。\n\n全曲以像极了铁轨接缝撞击声的轻快军鼓刷节奏贯穿始终，电锡塔尔与合成器齐奏出温暖明亮的七度旋律，和声层层推进宛如窗外飞驰的黄昏原野。",
+      "listening_cue": "盯住贯穿全曲的沙锤与鼓刷火车节拍，听主奏旋律与钢琴和弦是如何在不变的车轮节奏上展开一段悠长回忆。"
+    },
+    {
+      "position": 3,
+      "title": "Sincerely",
+      "artist": "细野晴臣",
+      "album": "Yours Sincerely",
+      "canonical_id": "细野晴臣::Sincerely",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6769082902",
+        "song_id": "6769082902",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今天的 wildcard 来自日本现代音乐传奇、YMO 灵魂人物细野晴臣《Sincerely》，把早期电子合成器、复古爵士摇摆与俏皮的人声念唱融合得轻盈洒脱。\n\n温暖圆润的合成器贝斯与干脆简洁的鼓机律动打底，点缀着微小的木琴、原声吉他与老式唱片沙沙质感，透出毫无负担的松弛幽默。",
+      "listening_cue": "留意各种短小却精确落点的打击乐与合成器点缀音色，体会大师级制作人“用减法做丰富声场”的功力。"
+    },
+    {
+      "position": 4,
+      "title": "Sugar for the Pill",
+      "artist": "Slowdive",
+      "album": "Slowdive",
+      "canonical_id": "Slowdive::Sugar for the Pill",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1210172774",
+        "song_id": "1210172774",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国自赏摇滚传奇 Slowdive 2017 年复出同名专辑的惊喜之作《Sugar for the Pill》，褪去早期狂躁音墙，展现出异常清澈温柔的梦境流行质地。\n\n浑厚而富有弹性的贝斯线率先立住脊梁，两把带有空间混响与延迟的清音吉他如水波般环绕交叠，男女双声部和声干净克制地悬浮其上。",
+      "listening_cue": "特别关注前奏那条极其抓耳的圆润贝斯律动，以及副歌进入时吉他音色从清脆变得如棉花般蓬松包裹的瞬间。"
+    },
+    {
+      "position": 5,
+      "title": "Take Me Somewhere Nice",
+      "artist": "Mogwai",
+      "album": "Rock Action",
+      "canonical_id": "Mogwai::Take Me Somewhere Nice",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/273165182",
+        "song_id": "273165182",
+        "storefront": "cn"
+      },
+      "analysis_summary": "苏格兰后摇领军乐队 Mogwai 2001 年专辑《Rock Action》最具代表性的经典长曲《Take Me Somewhere Nice》，用极简吉他琶音与微弱弦乐写出动人苍茫。\n\n低沉缓慢的双吉他分解和弦在大量混响中反复回荡，克制的人声如梦呓般轻声掠过，中后段突然加入的失真吉他与小提琴齐鸣把压抑情绪推向高潮。",
+      "listening_cue": "耐心跟随前两分钟稀疏的吉他音符沉淀下来，等待中段弦乐与厚重失真音墙骤然绽放时的震撼对比。"
+    }
+  ]
+}
