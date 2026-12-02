@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-11-29",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "三人游",
+      "artist": "方大同",
+      "album": "橙月",
+      "canonical_id": "方大同::三人游",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/313404860",
+        "song_id": "313404860",
+        "storefront": "cn"
+      },
+      "analysis_summary": "方大同《橙月》专辑代表作之一，用极轻巧的 R&B 律动包裹三人情感关系里的克制与距离感，在华语流行编曲里堪称干净耐听的范本。\n\n尼龙弦吉他拨奏与细腻电钢琴奠定柔和底色，鼓组采取干爽紧凑的切分敲击，副歌层叠的灵歌式伴唱和声温和托起人声线条，丝毫不显甜腻。",
+      "listening_cue": "留意前奏到第一段主歌进入时吉他与贝斯贴合的轻微切分停顿，以及尾段假音滑音转折处的空气感。"
+    },
+    {
+      "position": 2,
+      "title": "Sir Duke",
+      "artist": "Stevie Wonder",
+      "album": "The Definitive Collection",
+      "canonical_id": "Stevie Wonder::Sir Duke",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1446743186",
+        "song_id": "1446743186",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Stevie Wonder 收录于经典双碟专辑《Songs in the Key of Life》的致敬爵士乐名曲，开篇几小节便能让人感受到毫无保留的音乐生命力。\n\nClavinet 键盘弹跳律动、厚实贝斯线与由小号、萨克斯组成的高能铜管群形成极高密度对话，副歌间奏那段全体管乐与贝斯同步齐奏（unison）成为流行史名场面。",
+      "listening_cue": "重点聆听每次副歌结束后那段飞速上行再下行的铜管与贝斯齐奏乐句，感受律动张力如何在毫秒间统一爆发。"
+    },
+    {
+      "position": 3,
+      "title": "Blackbird",
+      "artist": "Brad Mehldau",
+      "album": "The Art of the Trio, Vol. One",
+      "canonical_id": "Brad Mehldau::Blackbird",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/358124911",
+        "song_id": "358124911",
+        "storefront": "cn"
+      },
+      "analysis_summary": "当代爵士钢琴名家 Brad Mehldau 早期三重奏专辑的标杆演绎，他并没有把披头士原曲当成简单翻弹，而是拆解成一段不断生长的即兴叙事。\n\n左手持续稳住低音律动与复调线条，右手在原曲旋律骨骼上展开透明而敏锐的即兴变奏；低音提琴与鼓刷则以高度默契的室内乐式呼应推进动态起伏。",
+      "listening_cue": "留意中段左手对位旋律逐渐增强、鼓组改用鼓棒轻敲铙钹推高张力的过渡，体会爵士三重奏“三方平等对话”的现场感。"
+    },
+    {
+      "position": 4,
+      "title": "Parfum D'étoiles",
+      "artist": "青叶市子",
+      "album": "Windswept Adan",
+      "canonical_id": "青叶市子::Parfum D'étoiles",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1714304939",
+        "song_id": "1714304939",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今天的 wildcard 来自日本创作音乐人青叶市子（Ichiko Aoba）概念杰作《Windswept Adan》，以近乎童话与海风织就的极简室内民谣打开听觉想象。\n\n清透的古典吉他泛音与克制细腻的女声贴耳展开，背景穿插微弱的风声、竖琴与柔和管弦点缀，整体声场犹如置身深夜海岛的微小房间。",
+      "listening_cue": "建议戴上耳机静静聆听吉他手指滑弦的细微摩擦声与人声气音，感受极低配器密度下依然饱满的空间景深。"
+    },
+    {
+      "position": 5,
+      "title": "On The Nature Of Daylight",
+      "artist": "马克思・李希特, 路易莎・富勒, Natalia Bonner, 约翰・梅特卡夫, Philip Sheppard & 克里斯・沃西",
+      "album": "The Blue Notebooks (15 Years)",
+      "canonical_id": "马克思・李希特, 路易莎・富勒, Natalia Bonner, 约翰・梅特卡夫, Philip Sheppard & 克里斯・沃西::On The Nature Of Daylight",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1368090483",
+        "song_id": "1368090483",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Max Richter 收录于《The Blue Notebooks》的当代极简古典名篇，仅凭极慢的弦乐下行和声便能承载深沉的时间重量与克制悲悯。\n\n由独奏大提琴、中提琴与双小提琴构成的五重奏编配从低音区缓缓叠入，长弓拉奏出几乎静止却暗流涌动的和声循环，音色温润如旧胶片。",
+      "listening_cue": "注意中段高音小提琴在长音之上缓缓浮现的瞬间，聆听五把弦乐器交织出的泛音共鸣与极缓呼吸感。"
+    }
+  ]
+}
