@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-01",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "噢!乖",
+      "artist": "窦唯",
+      "album": "黑梦",
+      "canonical_id": "窦唯::噢!乖",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/158798671",
+        "song_id": "158798671",
+        "storefront": "cn"
+      },
+      "analysis_summary": "窦唯 1994 年个人首张专辑《黑梦》经典曲目《噢!乖》，将西方后朋克/哥特摇滚的冷峻音色转化为极其独到的中文语感与情绪张力。\n\n清冷的箱琴与带有延迟效果的电吉他交织开场，随后稳重有力的底鼓与贝斯逐步推进，窦唯克制而略带呐喊质感的唱腔在结尾情绪彻底释放。",
+      "listening_cue": "留意前段克制念白式的语调如何在中后段一点点绷紧，直至最后吉他音墙与鼓点全面打开的情绪临界点。"
+    },
+    {
+      "position": 2,
+      "title": "Feather (feat. Cise Starr & Akin Yai)",
+      "artist": "Nujabes",
+      "album": "Kei Nishikori meets Nujabes",
+      "canonical_id": "Nujabes::Feather (feat. Cise Starr & Akin Yai)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1078923526",
+        "song_id": "1078923526",
+        "storefront": "cn"
+      },
+      "analysis_summary": "已故日本制作人 Nujabes 的标志性杰作《Feather》，把爵士钢琴采样与流畅说唱无缝缝合，二十年来始终是 Lo-Fi 与 Jazz Hip-Hop 的精神坐标。\n\n循环滚动的清澈钢琴与长笛采样构成轻盈骨架，扎实但不喧宾夺主的 Boom-Bap 鼓点托起双人说唱声线，整首曲目像秋夜微风般匀称流畅。",
+      "listening_cue": "关注钢琴循环乐句在每四小节结尾的微弱上扬呼吸感，以及伴奏长笛片段在人声间隙轻巧穿插的混音层次。"
+    },
+    {
+      "position": 3,
+      "title": "Naima (2020 Remaster)",
+      "artist": "John Coltrane",
+      "album": "Giant Steps (2020 Remaster)",
+      "canonical_id": "John Coltrane::Naima (2020 Remaster)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1531037509",
+        "song_id": "1531037509",
+        "storefront": "cn"
+      },
+      "analysis_summary": "萨克斯巨匠 John Coltrane 1959 年专辑《Giant Steps》中罕见的超缓拍抒情曲《Naima》，没有疾风暴雨般的“音墙”，却拥有最凝练的建筑感美感。\n\n在持续低音踏板音（pedal point）之上，次中音萨克斯以饱满温暖的弱奏吹出对称而舒展的长线条旋律，钢琴伴奏和弦色彩层层递进。",
+      "listening_cue": "重点听萨克斯在长音结尾微微颤动又迅速收束的吹奏气息，以及中段短小钢琴独奏如何自然把主旋律接回原调。"
+    },
+    {
+      "position": 4,
+      "title": "By the Roes, and by the Hinds of the Field",
+      "artist": "约翰・约翰逊, Air Lyndhurst String Orchestra & Anthony Weeden",
+      "album": "Orphée",
+      "canonical_id": "约翰・约翰逊, Air Lyndhurst String Orchestra & Anthony Weeden::By the Roes, and by the Hinds of the Field",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440775423",
+        "song_id": "1440775423",
+        "storefront": "cn"
+      },
+      "analysis_summary": "已故冰岛作曲家 Jóhann Jóhannsson 晚年力作《Orphée》的核心篇章，以极度克制的室内弦乐与古雅对位重写俄耳甫斯神话的回望时刻。\n\n伦敦 Air Lyndhurst 弦乐团温润的弓弦齐奏与细微的教堂管风琴、竖琴音色缓慢交叠，和声严谨古典却又带着现代极简主义的留白。",
+      "listening_cue": "聆听弦乐组从极弱（pianissimo）渐强至饱满和弦再悄然消散的动态曲线，感受空间自然混响的静谧张力。"
+    },
+    {
+      "position": 5,
+      "title": "Eden",
+      "artist": "Talk Talk",
+      "album": "Spirit of Eden",
+      "canonical_id": "Talk Talk::Eden",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/701395521",
+        "song_id": "701395521",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今天的 wildcard 是英国传奇乐队 Talk Talk 1988 年划时代专辑《Spirit of Eden》中的《Eden》，它几乎在无意识间奠定了后来“后摇滚（Post-Rock）”的美学基因。\n\n彻底抛弃商业流行歌曲结构，由零碎的口琴、低音单簧管、静谧原声吉他与突如其来的失真电吉他爆裂交替组成，大量篇幅留给空气与沉默。",
+      "listening_cue": "不要急于等待副歌——重点感受前五分钟如雾气般散落的乐器碎片，如何一步步积聚为中段陡然炸裂的吉他与风琴声浪。"
+    }
+  ]
+}
