@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-03",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "海阔天空",
+      "artist": "Beyond",
+      "album": "Rock'n'Roll",
+      "canonical_id": "Beyond::海阔天空",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/201575679",
+        "song_id": "201575679",
+        "storefront": "cn"
+      },
+      "analysis_summary": "1993 年发表的华语/粤语摇滚里程碑作品，黄家驹真挚粗粝的声线配合大跨度旋律推进，不靠华丽堆砌却拥有极强的空间感染力。\n\n开篇清澈而略带空气感的钢琴琶音立住抒情基调，进入副歌后木吉他、电吉他失真长音与扎实军鼓逐层铺开，尾段长达近两分钟的吉他独奏在强力弦乐铺底中持续推高情绪。",
+      "listening_cue": "留意两分半后电吉他主奏推弦进入时的动态抬升，以及尾奏多轨吉他声部此起彼伏时的混响尾韵。"
+    },
+    {
+      "position": 2,
+      "title": "Köln, January 24, 1975, Pt. II C (Live)",
+      "artist": "Keith Jarrett",
+      "album": "The Köln Concert (Live)",
+      "canonical_id": "Keith Jarrett::Köln, January 24, 1975, Pt. II C (Live)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440840575",
+        "song_id": "1440840575",
+        "storefront": "cn"
+      },
+      "analysis_summary": "爵士钢琴史上最传奇的现场录音之一，Keith Jarrett 面对一台音色单薄、踏板失灵的后台备用三角琴，反倒逼出了前所未有的极简旋律循环与内省律动。\n\n没有贝斯与鼓组伴奏，全靠单台原声三角钢琴在中音区构筑持续滚动的左手固定音型（ostinato），右手在高音区奏出带有福音与民谣色彩的明亮短句，夹杂着演奏者轻声哼唱的现场呼吸感。",
+      "listening_cue": "专注左手重复律动如何微小位移并改变和声色彩，同时听琴弦在科隆歌剧院木质厅堂中的自然衰减。"
+    },
+    {
+      "position": 3,
+      "title": "Goldberg Variations, BWV 988 (1955 Recording): Aria",
+      "artist": "格伦・古尔德",
+      "album": "Bach: Goldberg Variations, BWV 988 (The 1955 & 1981 Recordings)",
+      "canonical_id": "格伦・古尔德::Goldberg Variations, BWV 988 (1955 Recording): Aria",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/594521563",
+        "song_id": "594521563",
+        "storefront": "cn"
+      },
+      "analysis_summary": "格伦·古尔德（Glenn Gould）1955 年一鸣惊人的哥伦比亚首专开篇《咏叹调》，用几乎零踏板的清晰颗粒感彻底颠覆了当时浪漫派浓重揉弦的巴赫演奏传统。\n\n近距离拾音放大了钢琴击弦机干脆利落的机械质感与极高声部独立性，左中右各条对位声部线条分明得如同室内乐四重奏，几乎不依靠延音踏板营造模糊晕染。",
+      "listening_cue": "对比上下声部装饰音（trill/mordent）的颗粒均匀度，留意古尔德在慢板速度下如何靠时值微调保持呼吸流动。"
+    },
+    {
+      "position": 4,
+      "title": "Time (You and I)",
+      "artist": "Khruangbin",
+      "album": "Mordechai",
+      "canonical_id": "Khruangbin::Time (You and I)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1501585505",
+        "song_id": "1501585505",
+        "storefront": "cn"
+      },
+      "analysis_summary": "美国三人乐队 Khruangbin 2020 年专辑《Mordechai》核心曲目，把早期泰式迷幻摇滚音色、灵魂乐切分与轻盈的七十年代迪斯科律动无缝糅合。\n\nMark Speer 标志性的单线圈电吉他经过弹簧混响与轻度法兹润色，音色圆润透明；Laura Lee 沉稳弹跳的贝斯线与极简精准的四四拍鼓点搭建出极具漂浮感的松弛舞池空间。",
+      "listening_cue": "盯住副歌人声齐唱进入时吉他分解和弦与击弦贝斯（bassline）之间留出的充裕频段空隙。"
+    },
+    {
+      "position": 5,
+      "title": "Lilac",
+      "artist": "Tigran Hamasyan",
+      "album": "Mockroot",
+      "canonical_id": "Tigran Hamasyan::Lilac",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/945504786",
+        "song_id": "945504786",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】亚美尼亚钢琴家 Tigran Hamasyan《Mockroot》代表作，将高加索传统民谣调式、中东奇数复合节拍与重金属般的低音 riff 融进爵士钢琴三重奏框架。\n\n钢琴左手低音区与原声贝斯、底鼓精准咬合，构建出类似前卫金属般的锐利重拍矩阵；上方的右手旋律与无词吟唱人声却保持着高加索山区民谣的苍凉流动感。",
+      "listening_cue": "试着跟随曲中不断切换的奇数拍重音落点，感受重拍切分与上方抒情旋律之间的张力反差。"
+    }
+  ]
+}
