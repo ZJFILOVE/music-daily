@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-05",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "十万嬉皮",
+      "artist": "万能青年旅店",
+      "album": "万能青年旅店",
+      "canonical_id": "万能青年旅店::十万嬉皮",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1538548885",
+        "song_id": "1538548885",
+        "storefront": "cn"
+      },
+      "analysis_summary": "万能青年旅店首张同名专辑最具叙事爆发力的作品之一，将民谣般的木吉他开篇一步步推向由小号与失真吉他主导的摇滚戏剧高潮。\n\n前奏箱琴分解与手铃营造出略带慵懒的日常感，随后贝斯沉重落拍、大段小号齐鸣与失真吉他墙轰然介入，人声粗粝直白地穿行其间，形成强烈的荒诞对比。",
+      "listening_cue": "留意中后段小号声部在左中声道突然明亮刺破吉他失真音墙的那一刻，感受编曲张力的瞬间翻转。"
+    },
+    {
+      "position": 2,
+      "title": "Glory Box (Live / Remastered 2023)",
+      "artist": "Portishead",
+      "album": "Roseland NYC Live 25 (Remastered 2023)",
+      "canonical_id": "Portishead::Glory Box (Live / Remastered 2023)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1712707007",
+        "song_id": "1712707007",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国布里斯托神游舞曲先驱 Portishead 1998 年纽约 Roseland 舞厅经典现场重制版《Glory Box》，把原版黑胶采样节拍交给了整支三十人现场交响乐团。\n\n唱盘搓碟噪点、沉重延迟的军鼓反拍、粗粝电吉他滑音与现场宏阔弦乐团形成诡谲对比；主唱 Beth Gibbons 略带颤音的脆弱沙哑唱腔极具戏剧控制力。",
+      "listening_cue": "注意后半段过载吉他独奏与全编弦乐同时推高时，主唱尾音如何依然清晰地悬浮在暗黑低频之上。"
+    },
+    {
+      "position": 3,
+      "title": "Avril 14th",
+      "artist": "Aphex Twin",
+      "album": "Drukqs",
+      "canonical_id": "Aphex Twin::Avril 14th",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/282559791",
+        "song_id": "282559791",
+        "storefront": "cn"
+      },
+      "analysis_summary": "电子音乐鬼才 Aphex Twin 2001 年双碟巨著《Drukqs》中最广为传颂的温柔小品，全曲实际上是由 MIDI 控制的自动演奏预置钢琴（Disklavier）精准弹奏。\n\n由于没有人为手指力度的常规起伏，而是以精密机械控制琴槌敲击力与阻尼，麦克风近距捕捉到木制钢琴琴腔微弱的踏板机械杂音与清冽透明的延音余韵。",
+      "listening_cue": "静下心去听音符落键后琴槌回弹与内部共鸣板的细微“咔哒”声，体会机械精确与极度怀旧旋律之间的奇妙反差。"
+    },
+    {
+      "position": 4,
+      "title": "Lingus (Live)",
+      "artist": "Snarky Puppy",
+      "album": "2015/11/13 Live in Rio de Janeiro, BR",
+      "canonical_id": "Snarky Puppy::Lingus (Live)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1073714240",
+        "song_id": "1073714240",
+        "storefront": "cn"
+      },
+      "analysis_summary": "现代融合爵士大乐团 Snarky Puppy 代表作《Lingus》的 2015 年里约现场版本，在长达十五分钟的演奏中把电声律动与即兴张力推向极致。\n\n双鼓手叠加的严密复合切分、厚实铜管齐奏、合成器贝斯与多轨键盘相互咬合，为中后段 Cory Henry 那段载入现代爵士史册的合成器长篇独奏铺平舞台。",
+      "listening_cue": "跟住全曲五分钟后合成器独奏逐渐从单音走向复调和弦轰鸣的推进过程，留意鼓手与独奏者之间的实时眼神/节奏呼应。"
+    },
+    {
+      "position": 5,
+      "title": "Cello Suite No. 1 in G Major, BWV 1007: I. Prélude",
+      "artist": "马友友",
+      "album": "巴哈: 大提琴无伴奏组曲全套 (2009 Remastered)",
+      "canonical_id": "马友友::Cello Suite No. 1 in G Major, BWV 1007: I. Prélude",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/381515553",
+        "song_id": "381515553",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】马友友 1983 年初版巴赫《无伴奏大提琴组曲》开篇《G 大调第一组曲：前奏曲》，以清澈温暖的弓法与从容呼吸感成为近半世纪最经典的入门标杆录音。\n\n完全没有其他乐器伴奏，单凭大提琴四根琴弦上的分解和弦（arpeggio）同时暗示出低音根音进行与高音旋律走向，琴弓擦弦的松香味与木质共鸣极度真实。",
+      "listening_cue": "重点聆听每组八个十六分音符里最低音与最高音构成的两条隐形声部，看大提琴如何“一把琴演活多声部”。"
+    }
+  ]
+}
