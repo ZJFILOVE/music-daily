@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-04",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "左右手",
+      "artist": "张国荣",
+      "album": "I Am What I Am",
+      "canonical_id": "张国荣::左右手",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1442918718",
+        "song_id": "1442918718",
+        "storefront": "cn"
+      },
+      "analysis_summary": "张国荣跨越世纪的粤语经典代表作，叶良俊细腻的旋律线条配合他松弛而极具叙事分寸感的中低音咬字，克制中见深情。\n\n前奏以清亮的电钢琴与木吉他轻柔点题，进入主歌后温润厚实的弦乐群与简洁慢拍鼓组托起人声，没有过度炫技的混响，把焦点牢牢留在嗓音细微的喉音与气声变化上。",
+      "listening_cue": "留意主歌向副歌转折处张国荣半气声过渡到胸声的力度控制，以及弦乐齐奏推起时的温润中频厚度。"
+    },
+    {
+      "position": 2,
+      "title": "恋人へ",
+      "artist": "Lamp",
+      "album": "恋人へ",
+      "canonical_id": "Lamp::恋人へ",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1486281115",
+        "song_id": "1486281115",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本乐队 Lamp 2004 年传奇同名专辑标题曲，在七十年代巴西波萨诺瓦、爵士流行与日式细腻和声转调之间找到了极为罕见的透明平衡。\n\n尼龙弦吉他轻柔扫弦、略带复古磁带饱和感的电钢琴 Rhodes 与柔美小号/长笛对位穿插其间，男女声部交叠柔和克制，整张混音呈现出淡淡的琥珀色暖意。",
+      "listening_cue": "追踪歌曲中段连续几次意料之外却顺滑无比的半音阶转调，以及长笛与小号短句在左右声道轮流接应的位置。"
+    },
+    {
+      "position": 3,
+      "title": "Come Away With Me",
+      "artist": "Norah Jones",
+      "album": "Come Away With Me (Super Deluxe Edition)",
+      "canonical_id": "Norah Jones::Come Away With Me",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1625058484",
+        "song_id": "1625058484",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Norah Jones 2002 年格莱美横扫之作的同名点题曲，用一把钢弦木吉他、一架三角钢琴和微醺沙哑的嗓音示范了什么叫“小编制顶级录音质感”。\n\n吉他与贝斯拨弦的泛音极其饱满自然，钢琴和弦只用极少音符点缀空拍，鼓刷如羽毛般轻扫军鼓鼓皮，让主唱靠近话筒的唇齿呼吸细节清晰可辨。",
+      "listening_cue": "关掉环境噪声，仔细听木吉他扫弦声像在左侧与钢琴在右侧之间如何自然融合成一个舒适的客厅声场。"
+    },
+    {
+      "position": 4,
+      "title": "What's Going On (Original Single Mix)",
+      "artist": "Marvin Gaye",
+      "album": "What's Going On (Deluxe Edition 50th Anniversary)",
+      "canonical_id": "Marvin Gaye::What's Going On (Original Single Mix)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1547897183",
+        "song_id": "1547897183",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Marvin Gaye 1971 年打破摩城（Motown）流水线模板的划时代名作，也是他首次将多轨自和声叠加技术用于表达社会关切与反战思考。\n\n开场街头寒暄人声与随性中音萨克斯独白迅速打破传统唱片边界，紧接着 James Jamerson 极其灵动跳跃的贝斯线与康加鼓手鼓、弦乐交织，主唱主声道与自己和声道形成微妙呼应。",
+      "listening_cue": "盯住贯穿全曲的康加鼓与切分贝斯律动，留意 Marvin Gaye 如何把同一条主旋律在不同声部里唱出“对话感”。"
+    },
+    {
+      "position": 5,
+      "title": "Music for 18 Musicians (Modular Version): Section I",
+      "artist": "Ensemble Signal",
+      "album": "Steve Reich: Music for 18 Musicians",
+      "canonical_id": "Ensemble Signal::Music for 18 Musicians (Modular Version): Section I",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/984734027",
+        "song_id": "984734027",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】纽约当代室内乐团 Ensemble Signal 演绎极简主义大师 Steve Reich《Music for 18 Musicians》第一乐章，用马林巴琴、颤音琴与单簧管的连续脉动构建声学时间雕塑。\n\n没有传统交响曲式的主题展开，而是由两架钢琴、四台木琴/马林巴持续敲击等速八分音符脉冲作为骨架，弦乐与木管按呼吸长度依次吹出十一组和弦的渐强与渐弱。",
+      "listening_cue": "不要去等传统意义上的高潮，而是专注于固定脉冲之上单簧管与弦乐声部像潮汐般缓缓浮现又退去的声波干涉感。"
+    }
+  ]
+}
