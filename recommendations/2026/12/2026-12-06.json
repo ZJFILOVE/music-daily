@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-06",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "蓝莲花",
+      "artist": "许巍",
+      "album": "时光·漫步",
+      "canonical_id": "许巍::蓝莲花",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/905191009",
+        "song_id": "905191009",
+        "storefront": "cn"
+      },
+      "analysis_summary": "许巍 2002 年经典专辑《时光·漫步》中最具传唱度的代表作，结构极其干净利落，用最朴素的四和弦进行写出了开阔透亮的远行感。\n\n开篇标志性的清音延音电吉他单音 riff 与稳重贝斯线迅速确立空间感，中段沙哑宽厚的中音人声与节奏吉他齐奏相互托举，没有冗余合成器装饰却极耐单曲循环。",
+      "listening_cue": "留意前奏清音吉他那几下干净利落的延迟回声节奏，以及副歌进入时鼓组镲片打开整个声场的瞬间。"
+    },
+    {
+      "position": 2,
+      "title": "Long Season (Live At Akasaka Blitz / 1998)",
+      "artist": "Fishmans",
+      "album": "98.12.28 Otokotachino Wakare (Live)",
+      "canonical_id": "Fishmans::Long Season (Live At Akasaka Blitz / 1998)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1416934417",
+        "song_id": "1416934417",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】日本梦幻摇滚/Dub 传奇乐队 Fishmans 主唱佐藤伸治辞世前夕、1998 年 12 月 28 日赤坂 BLITZ 告别演出的终极现场版《Long Season》。\n\n将原本基于单段旋律主题的 41 分钟超长史诗转化为极具现场生命力的动态交响：Dub 延迟回响贝斯、清澈钢琴主题循环、小提琴高音长吟与骤然爆发的失真鼓点交错推进。",
+      "listening_cue": "给自己留出一段不被打扰的时间，跟随前十分钟钢琴动机逐渐被小提琴、手风琴与迷幻吉他层层包裹的缓慢变形。"
+    },
+    {
+      "position": 3,
+      "title": "This Must Be the Place (Naive Melody) [Live]",
+      "artist": "Talking Heads",
+      "album": "Stop Making Sense (Live) [Special New Edition]",
+      "canonical_id": "Talking Heads::This Must Be the Place (Naive Melody) [Live]",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/290073042",
+        "song_id": "290073042",
+        "storefront": "cn"
+      },
+      "analysis_summary": "美国新浪潮艺术摇滚乐队 Talking Heads 传奇演唱会电影《Stop Making Sense》现场版，全曲几乎建立在简单可爱的两和弦合成器循环与交换乐器演奏之上。\n\n主唱 David Byrne 跳脱神经质的假声与真声切换，配上灵巧跳跃的合成器贝斯、极简键盘钩子与非洲打击乐律动，把极普通的情歌模板唱出了天真温暖的日常幸福感。",
+      "listening_cue": "留意副歌后半段台上乐手陆续加入打击乐与键盘和声时，原本单薄的电子循环如何越滚越饱满。"
+    },
+    {
+      "position": 4,
+      "title": "Misty",
+      "artist": "Ella Fitzgerald",
+      "album": "Let No Man Write My Epitaph (Soundtrack from the Motion Picture)",
+      "canonical_id": "Ella Fitzgerald::Misty",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1469581620",
+        "song_id": "1469581620",
+        "storefront": "cn"
+      },
+      "analysis_summary": "“爵士第一夫人”Ella Fitzgerald 1960 年小编制电影原声版《Misty》，仅有钢琴伴奏却将她惊人的音准控制力与丝绒般的气息质感展现得淋漓尽致。\n\n脱离大乐队铜管喧嚣后，Paul Smith 灵动克制的单台钢琴只用细腻和弦引导走向，Ella 的中音区圆润温暖、高音切换毫无裂痕，每个滑音与颤音都像是精准计算后的自然流露。",
+      "listening_cue": "注意歌曲中段转调桥段（bridge）Ella 如何用极轻的气声起音再瞬间稳住音高，几乎听不到换气断点。"
+    },
+    {
+      "position": 5,
+      "title": "Movement 1 (feat. London Symphony Orchestra)",
+      "artist": "Floating Points & Pharoah Sanders",
+      "album": "Promises (feat. London Symphony Orchestra)",
+      "canonical_id": "Floating Points & Pharoah Sanders::Movement 1 (feat. London Symphony Orchestra)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1550697824",
+        "song_id": "1550697824",
+        "storefront": "cn"
+      },
+      "analysis_summary": "电子制作人 Floating Points（Sam Shepherd）与八十高龄的精神爵士传奇萨克斯手 Pharoah Sanders 及伦敦交响乐团 2021 年联袂打造的跨界名盘开篇《Movement 1》。\n\n贯穿全曲的七音符古键琴（harpsichord）与模拟合成器循环像星尘般缓缓旋转，Pharoah Sanders 沙哑却极其温柔的次中音萨克斯长音在伦敦交响乐团丝绸般的弦乐铺底中若隐若现。",
+      "listening_cue": "紧盯那段反复循环的七音符分解动机，感受每次循环后模拟合成器低通滤波器微微打开所带来的暖度与空间变化。"
+    }
+  ]
+}
