@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-07",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "棋子",
+      "artist": "王菲",
+      "album": "天空",
+      "canonical_id": "王菲::棋子",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1443363501",
+        "song_id": "1443363501",
+        "storefront": "cn"
+      },
+      "analysis_summary": "王菲 1994 年里程碑专辑《天空》核心抒情曲之一，在极克制的室内乐级编制里完成近乎零修饰的声线悬浮感，是检验人声微动态与空气感的绝佳曲目。\n\n开篇清澈干燥的尼龙弦与钢弦原声吉他分解和弦奠定极低噪声基底，随后大提琴长音与极轻的沙锤铺出宽阔尾韵；王菲中音区清亮克制、高音段自然转入头声假声，几乎听不到过度压缩的痕迹。",
+      "listening_cue": "留意开场十秒内木吉他拨弦瞬态与房间自然残响，以及副歌段人声进入时气声边缘细腻的颗粒感。"
+    },
+    {
+      "position": 2,
+      "title": "So What [2022 Remaster] [Live at Philharmonic Hall, New York, NY - February 1964]",
+      "artist": "Miles Davis",
+      "album": "\"Four\" & More (2022 Remaster)",
+      "canonical_id": "Miles Davis::So What [2022 Remaster] [Live at Philharmonic Hall, New York, NY - February 1964]",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/159071766",
+        "song_id": "159071766",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Miles Davis 第二黄金五重奏（Wayne Shorter、Herbie Hancock、Ron Carter、Tony Williams）1964 年 2 月林肯中心音乐厅现场版《So What》，速度远超 1959 年《Kind of Blue》录音室版，充满年轻鼓手掀翻全场的爆裂能量。\n\nRon Carter 标志性的双音贝斯主题刚刚落下，18 岁的 Tony Williams 便以疾风骤雨般的碎钹滚奏把节奏往前猛推，Herbie Hancock 尖锐短促的切分钢琴和弦与 Miles 金属感十足的冲锋小号互相追逐。",
+      "listening_cue": "紧盯前奏贝斯呼应段落结束转入快板的一刹那，感受 Tony Williams 军鼓与吊镲如何瞬间拉高整支乐队的张力。"
+    },
+    {
+      "position": 3,
+      "title": "グッドバイ -album version-",
+      "artist": "toe",
+      "album": "For Long Tomorrow",
+      "canonical_id": "toe::グッドバイ -album version-",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/341744561",
+        "song_id": "341744561",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本器乐数学摇滚代表乐队 toe 2009 年专辑《For Long Tomorrow》专辑版名曲，把原本偏冷峻的奇数拍几何吉他编写成极富人性温度与呼吸感的合奏对话。\n\n两把清音 Telecaster 电吉他以轻盈延音与泛音点缀交替编织复调线条，土岐麻子客串的轻柔女声只在曲末低吟叠加；全曲真正的主角是鼓手柏仓隆史既松弛又极度精确的鬼音（ghost notes）军鼓与底鼓切分。",
+      "listening_cue": "聆听中后段全乐队声量收敛后再骤然拔起时，军鼓边缘敲击与双吉他错位泛音如何严丝合缝地咬合。"
+    },
+    {
+      "position": 4,
+      "title": "Both Sides, Now",
+      "artist": "Joni Mitchell",
+      "album": "Clouds",
+      "canonical_id": "Joni Mitchell::Both Sides, Now",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/74769301",
+        "song_id": "74769301",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Joni Mitchell 1969 年《Clouds》中的原声首录版本《Both Sides, Now》，相比她 2000 年晚年管弦版更轻盈剔透，展现二十五岁民谣诗人对吉他开放调弦与纯真音色的极致掌控。\n\n全曲只以一把开放调弦原声吉他与干净近场人声为核心，极少额外配器遮挡；左手和弦把位在指板移动时泛出的饱满泛音群赋予每段主歌明亮的钟鸣质感。",
+      "listening_cue": "注意吉他拨片扫过中高音弦时自然留存的延音光晕，以及她每句尾音从清亮瞬间落回温和胸声的滑音处理。"
+    },
+    {
+      "position": 5,
+      "title": "Chan Chan",
+      "artist": "Buena Vista Social Club",
+      "album": "Buena Vista Social Club",
+      "canonical_id": "Buena Vista Social Club::Chan Chan",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1716598344",
+        "song_id": "1716598344",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】1997 年格莱美传奇专辑《Buena Vista Social Club》开篇曲，一群平均七旬的古巴老乐手在哈瓦那老录音室用老式模拟磁带一气呵成，记录下不可复制的拉丁声学现场质感。\n\n标志性的古巴三弦琴（tres）与原声吉他率先奏出简单却抓耳的四和弦循环，随后康加鼓、邦戈鼓、木质沙锤与低沉原声贝斯温和铺开，两支哑音长号与主唱和声在暖黄模拟声场中此起彼伏。",
+      "listening_cue": "留意左声道原声吉他与右声道特雷斯琴的拨弦空间分离度，以及长号进入瞬间吹奏出的干燥铜管空气感。"
+    }
+  ]
+}
