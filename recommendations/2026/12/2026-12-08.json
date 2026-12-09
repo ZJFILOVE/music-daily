@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-08",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "挪威的森林",
+      "artist": "伍佰",
+      "album": "爱你伍佰年: 2",
+      "canonical_id": "伍佰::挪威的森林",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/379810432",
+        "song_id": "379810432",
+        "storefront": "cn"
+      },
+      "analysis_summary": "伍佰极具代表性的经典之作（1996 年《爱情的尽头》曲目，收于精选实录《爱你伍佰年》），用极其直白却结构严整的编曲写出了粗粝、开阔而又细腻的台湾摇滚气度。\n\n前奏大段钢弦木吉他独立扫弦与主唱沙哑宽厚的中音紧贴发声，随后电吉他失真和弦与稳重鼓点切入推开副歌，间奏电吉他 solo 毫不炫技却句句落在旋律重心之上。",
+      "listening_cue": "留意开场近半分钟纯粹木吉他伴奏里琴弦摩擦与箱体共鸣质感，以及全乐队齐奏瞬间声场陡然拓宽的反差。"
+    },
+    {
+      "position": 2,
+      "title": "Waltz for Debby",
+      "artist": "Bill Evans",
+      "album": "New Jazz Conceptions",
+      "canonical_id": "Bill Evans::Waltz for Debby",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1443195687",
+        "song_id": "1443195687",
+        "storefront": "cn"
+      },
+      "analysis_summary": "收录于 Bill Evans 1956 年首张个人专辑《New Jazz Conceptions》的《Waltz for Debby》最初独奏雏形，虽然仅有不到两分钟，却已凝结他此后一生的印象派爵士和声美学。\n\n完全脱离贝斯与鼓组支撑，仅靠单台三角钢琴在三拍子摇摆与精细的根音-延伸音（rootless voicings）之间游走，左手内声部像大提琴般缓缓流动，右手触键清脆如水滴。",
+      "listening_cue": "重点倾听左手伴奏声部在中音区隐约走出的下行半音旋律线，感受单人独奏如何在不加速的前提下制造轻盈推进感。"
+    },
+    {
+      "position": 3,
+      "title": "Iceblink Luck",
+      "artist": "Cocteau Twins",
+      "album": "Heaven Or Las Vegas (Remastered)",
+      "canonical_id": "Cocteau Twins::Iceblink Luck",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/258199466",
+        "song_id": "258199466",
+        "storefront": "cn"
+      },
+      "analysis_summary": "苏格兰梦幻流行（Dream Pop）先驱 Cocteau Twins 1990 年巅峰专辑《Heaven or Las Vegas》代表作，把延迟效果器电吉他与难以分辨语义的高音美声合成一座璀璨声学万花筒。\n\nRobin Guthrie 用多层合唱（chorus）与长尾混响处理的电吉他交叠出如海浪折射般的闪亮织体，稳定鼓机律动托起全曲底盘，Elizabeth Fraser 在高音区自由跳跃，将嗓音彻底转化为纯粹管弦乐器。",
+      "listening_cue": "聚焦副歌段左右声道铺开的合唱吉他高频泛音群，体验主唱在真假声之间丝滑滑行带来的失重漂浮感。"
+    },
+    {
+      "position": 4,
+      "title": "Dean Town",
+      "artist": "Vulfpeck",
+      "album": "The Beautiful Game",
+      "canonical_id": "Vulfpeck::Dean Town",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1877219401",
+        "song_id": "1877219401",
+        "storefront": "cn"
+      },
+      "analysis_summary": "当代独立放克乐队 Vulfpeck 2016 年器乐神曲《Dean Town》（向传奇贝斯手 Jaco Pastorius《Teen Town》致敬），堪称现代干声录音与紧致电贝斯律动的教科书级示范。\n\n全曲几乎没有任何冗余混响修饰：鼓组像在客厅咫尺录制般干爽扎实，Joe Dart 的被动拾音器 Jazz Bass 从头到尾跑出颗粒分明、毫无粘连的十六分音符，配上电钢与清音吉他切分，把极简放克推向高潮。",
+      "listening_cue": "注意开篇贝斯独奏与随后军鼓底鼓精准咬合的瞬间，感受每一颗电贝斯拨弦的木头质感与手指触弦瞬态。"
+    },
+    {
+      "position": 5,
+      "title": "Water No Get Enemy",
+      "artist": "D'Angelo, Femi Kuti, Macy Gray, Roy Hargrove, NILE RODGERS, The Soultronics, Positive Force & Red Hot Org",
+      "album": "Red Hot + Riot",
+      "canonical_id": "D'Angelo, Femi Kuti, Macy Gray, Roy Hargrove, NILE RODGERS, The Soultronics, Positive Force & Red Hot Org::Water No Get Enemy",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1657731066",
+        "song_id": "1657731066",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】2002 年纪念尼日利亚 Afrobeat 宗师 Fela Kuti 的全明星合辑《Red Hot + Riot》压轴重磅，集结 D’Angelo、Femi Kuti、Roy Hargrove 与 Nile Rodgers 重新演绎《Water No Get Enemy》。\n\n厚重稳健的双贝斯/多打击乐复合节拍打底，Nile Rodgers 标志性如剪刀般干脆的放克吉他切音穿插其中，Roy Hargrove 领衔的铜管组与 Femi Kuti 次中音萨克斯轮番轰鸣，D’Angelo 则以醇厚灵魂乐多轨和声稳居核心。",
+      "listening_cue": "留意前奏非洲打击乐与电吉他切分各自占领不同频率窗后，Roy Hargrove 领奏小号群高音齐鸣炸开声场的瞬间。"
+    }
+  ]
+}
