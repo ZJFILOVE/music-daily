@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-09",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "克卜勒",
+      "artist": "孙燕姿",
+      "album": "克卜勒",
+      "canonical_id": "孙燕姿::克卜勒",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1443147414",
+        "song_id": "1443147414",
+        "storefront": "cn"
+      },
+      "analysis_summary": "孙燕姿 2014 年第十二张个人专辑《克卜勒》同名主打曲——她音乐生涯最具空间纵深感与个人辨识度的作品之一，以极高密度的情感控制和从低吟到高音爆发的动态跨度著称。\n\n前奏只用极稀疏的钢琴单音与微弱环境电流铺陈出夜空般的留白，孙燕姿以近乎耳语的气声颗粒贴近麦克风起唱；进入主歌后段与副歌时，温暖厚实的弦乐组、稳重实木鼓点与清亮电吉他分层涌入，托起她标志性的中音胸腔共鸣与穿透力十足的高音延展。",
+      "listening_cue": "重点捕捉开篇一分钟内钢琴弱音敲击与她喉音轻微颗粒的近距离质感，以及第一次副歌弦乐群拉开宽广声场时她转音的稳健控制。"
+    },
+    {
+      "position": 2,
+      "title": "My Jinji (Audiotree Live)",
+      "artist": "落日飞车",
+      "album": "落日飛車 Sunset Rollercoaster (Audiotree Live) - EP",
+      "canonical_id": "落日飞车::My Jinji (Audiotree Live)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1780731234",
+        "song_id": "1780731234",
+        "storefront": "cn"
+      },
+      "analysis_summary": "台北浪漫迷幻乐队落日飞车（Sunset Rollercoaster）在芝加哥 Audiotree 录音室的一镜到底现场版《My Jinji》，相比专辑版多了一份现场呼吸起伏与乐手眼神交汇的松弛感。\n\n温暖失真的 Rhodes 电钢与复古合成器铺就丝绒般的和声地毯，贝斯慢条斯理地在反拍稳稳拖曳律动；后半段次中音萨克斯独奏响起时与电吉他泛音交相缠绕，还原 80 年代都会夜色灵魂乐气质。",
+      "listening_cue": "留意后半段萨克斯独奏接管旋律主线时，电吉他与电钢如何刻意退让空间却用精细颤音衬托气氛。"
+    },
+    {
+      "position": 3,
+      "title": "First Love",
+      "artist": "Utada",
+      "album": "First Love - EP",
+      "canonical_id": "Utada::First Love",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1445055008",
+        "song_id": "1445055008",
+        "storefront": "cn"
+      },
+      "analysis_summary": "宇多田光 1999 年十六岁推出即改写亚洲流行音乐版图的《First Love》同名曲，即便历经二十余年回听，其美式 R&B 律动与细腻弦乐编排的契合度依然无出其右。\n\n稳重优雅的钢片琴与原声钢琴动机贯穿始终，配以极其克制的 R&B 电子底鼓与细碎踩镲；16 岁 Utada 兼有美式 R&B 喉部转音敏捷度与东方抒情气声的嗓音在双声道和声包裹下丝毫不显甜腻。",
+      "listening_cue": "注意桥段进入最后一遍副歌前那一瞬人声清唱落拍与弦乐上行推涌的配合，以及转音尾韵的微弱呼吸控制。"
+    },
+    {
+      "position": 4,
+      "title": "Watermelon Man",
+      "artist": "Herbie Hancock",
+      "album": "Head Hunters",
+      "canonical_id": "Herbie Hancock::Watermelon Man",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/158571552",
+        "song_id": "158571552",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Herbie Hancock 1973 年划时代专辑《Head Hunters》开篇重制版《Watermelon Man》——他把十年前的硬波普小品彻底改造成融合非洲部落吹管、Clavinet 放克键盘与 ARP 模拟合成器的 Jazz-Funk 经典。\n\n全曲以模拟非洲俾格米人 Hindewho 风格、向啤酒瓶口交替吹气与吟唱的奇特呼吸循环开场，随后 Paul Jackson 极具弹性的电贝斯、Harvey Mason 紧致鼓点与 Herbie 手中滑稽却凶猛的 Clavinet 与模拟合成器层层叠入。",
+      "listening_cue": "紧盯开篇一分钟吹瓶声与打击乐逐渐拼装出整条律动引擎的过程，感受合成器贝斯与原声打击乐器之间奇异的音色融合。"
+    },
+    {
+      "position": 5,
+      "title": "Ali Farka Touré",
+      "artist": "Toumani Diabaté",
+      "album": "The Mandé Variations",
+      "canonical_id": "Toumani Diabaté::Ali Farka Touré",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1716600555",
+        "song_id": "1716600555",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】西非马里科拉琴（Kora）大师 Toumani Diabaté 2008 年纯粹独奏名盘《The Mandé Variations》中致敬传奇吉他手 Ali Farka Touré 的深情挽歌，全曲零伴奏却宛如两人三声部合奏。\n\n21 弦葫芦共鸣腔科拉琴在完全原声的近场录音下展现出惊人的物理宽容度：双手拇指稳定拨出厚实温暖的低音顽固型，其余手指同时在高音区编织出如竖琴与古典吉他交融的澄澈对位旋律。",
+      "listening_cue": "仔细分辨低音循环音型与高音即兴琶音各自独立的节奏声部，感受葫芦共鸣箱木质与羊皮膜带来的温润空气震动。"
+    }
+  ]
+}
