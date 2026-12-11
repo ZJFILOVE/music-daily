@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-11",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "绿光",
+      "artist": "孙燕姿",
+      "album": "风箏",
+      "canonical_id": "孙燕姿::绿光",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/297994309",
+        "song_id": "297994309",
+        "storefront": "cn"
+      },
+      "analysis_summary": "孙燕姿 2001 年第三张个人专辑《风箏》中的明快舞曲代表作，本次按用户明确点歌安排（user_requested_artist_cooldown_override）。它与前一日静谧克制的《遇见》形成鲜明动静对照，把凯尔特民间音色与千禧年华语电子舞曲编排融为极具感染力的周五节拍。\n\n全曲以清脆跳跃的爱尔兰哨笛（tin whistle）动机与明朗合成器节奏切入，轻快的切分电吉他、弹性贝斯与层叠击掌声托起轻盈动感；孙燕姿明亮透彻的头腔共鸣与干脆利落的节奏咬字在副歌与说唱段落间游刃有余，丝毫不显拥挤。",
+      "listening_cue": "重点捕捉前奏与间奏中爱尔兰哨笛灵动的高频装饰音，以及间奏节拍骤然收束后再由重拍鼓组与和声齐齐推开的律动释放。"
+    },
+    {
+      "position": 2,
+      "title": "七里香",
+      "artist": "周杰伦",
+      "album": "七里香",
+      "canonical_id": "周杰伦::七里香",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/536115195",
+        "song_id": "536115195",
+        "storefront": "cn"
+      },
+      "analysis_summary": "周杰伦 2004 年同名专辑《七里香》主打曲，由钟兴民担纲编曲，以极其精准的夏末意象声景与抒情摇滚层次成为华语流行史上一听即辨的时代坐标。\n\n前奏一串清透摇曳的金属风铃声随即带入大提琴长音与高音区弦乐铺陈，紧接着原声木吉他清亮扫弦与稳重实木套鼓确立起明朗摇摆的中速律动；副歌阶段失真电吉他稳步托厚中低频，与周杰伦松弛而富有颗粒感的节奏断句形成极具呼吸感的听觉张力。",
+      "listening_cue": "细听前奏风铃声渐退与第一波弦乐群交接的瞬间，以及间奏电吉他独奏与弦乐复调在左右声道交错推进的宽阔声场。"
+    },
+    {
+      "position": 3,
+      "title": "Last Summer Whisper",
+      "artist": "杏里",
+      "album": "Heaven Beach",
+      "canonical_id": "杏里::Last Summer Whisper",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/834248226",
+        "song_id": "834248226",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本 City Pop 黄金年代女声杏里（Anri）1982 年第四张专辑《Heaven Beach》中最受黑胶藏家与当代乐迷推崇的深曲之一，由角松敏生创作词曲，凝结了东京 80 年代初期都会夜色与海风松弛感。\n\n编曲以极其克制而性感的模拟录音质感见长：低频是一条丝滑游走、略带微弱滑音的无品感电贝斯线条，搭配轻柔的军鼓边击（rimshot）、温暖的电钢铺底与清脆干净的吉他切分；杏里不紧不慢的轻气声唱腔像悬浮在夏夜空气中的光晕，让整首歌在舒缓中暗藏上瘾律动。",
+      "listening_cue": "把注意力放在贯穿全曲的电贝斯滑音与清脆军鼓边击之间的留白，感受电钢长音和弦如何把整首录音包裹出湿润的模拟磁带暖度。"
+    },
+    {
+      "position": 4,
+      "title": "Everybody Wants to Rule the World",
+      "artist": "Tears for Fears",
+      "album": "Songs from the Big Chair",
+      "canonical_id": "Tears for Fears::Everybody Wants to Rule the World",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440813515",
+        "song_id": "1440813515",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国新浪潮乐队 Tears for Fears 1985 年经典专辑《Songs from the Big Chair》的代表杰作，也是 1980 年代合成器流行（Synth-Pop）史上极少数采用 12/8 三连音摇摆节拍却横扫全球榜单的制作奇观。\n\n前奏由晶莹跳动的双音合成器琶音与清脆清音电吉他同步展开，混合电子鼓机与真实打击乐的摇摆律动赋予全曲奇妙的公路滑行感；Curt Smith 冷静克制的中音人声与合成器垫音交织，后半段 Roland Orzabal 奏出的清亮过载电吉他独奏则把全曲推向开阔高潮。",
+      "listening_cue": "体会全曲不同于常规四四拍舞曲的 12/8 三连音轻盈摇摆感，并重点留意两段电吉他独奏从清澈明亮过渡到饱满延迟混响的音色演进。"
+    },
+    {
+      "position": 5,
+      "title": "True Sorry",
+      "artist": "Ibrahim Maalouf",
+      "album": "Illusions",
+      "canonical_id": "Ibrahim Maalouf::True Sorry",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/730971581",
+        "song_id": "730971581",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】黎巴嫩裔法国小号演奏家 Ibrahim Maalouf 2013 年专辑《Illusions》中最具感染力的纯器乐代表作，以独创的四活塞微音小号（quarter-tone trumpet）在现代爵士、中东 Maqam 微分音与摇滚铜管齐奏之间架起壮阔桥梁。\n\n开篇仅以柔和电钢与清透电吉他铺设沉思氛围，随后微音小号吹出极具中东叙事哀婉色彩却又极其克制的主题旋律；随着行进乐队式的军鼓滚奏、厚实电贝斯与三把次中音/高音铜管群逐步叠入，整首作品如电影长镜头般层层递进至极具宣泄感的铜管齐鸣高潮。",
+      "listening_cue": "重点分辨独奏小号中段那几个微妙的阿拉伯四分之一微分音滑移，以及中后段全铜管组与鼓组逐层叠加推向宏大齐奏时的动态跨度。"
+    }
+  ]
+}
