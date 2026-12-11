@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-10",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "遇见",
+      "artist": "孙燕姿",
+      "album": "这一刻",
+      "canonical_id": "孙燕姿::遇见",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/541857030",
+        "song_id": "541857030",
+        "storefront": "cn"
+      },
+      "analysis_summary": "孙燕姿 2003 年新歌加精选辑《这一刻》（The Moment）的代表主打曲，本次按用户明确点歌安排（user_requested_artist_cooldown_override）。它以近乎素颜的民谣吉他分解和弦与层层舒展的弦乐编排，成为华语流行史上最具耐久度与克制情绪张力的抒情典范。\n\n前奏由清脆通透的原声钢弦吉他与微弱钢琴点缀拉开，孙燕姿在中低音区采用贴耳、略带颗粒感的自然吐字；进入副歌后，柔韧的电贝斯、克制的套鼓刷击与宽广弦乐群渐次汇入，既不以高音炫技压迫听感，又在尾段借和声推进稳稳抬升整体动态。",
+      "listening_cue": "重点留意开篇钢弦吉他分解和弦的拨弦泛音与主歌人声气声的近场距离，以及第二次副歌弦乐群高音域铺展时她收放自如的尾音控制。"
+    },
+    {
+      "position": 2,
+      "title": "Pretender",
+      "artist": "Official胡子男dism",
+      "album": "Traveler",
+      "canonical_id": "Official胡子男dism::Pretender",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1479397873",
+        "song_id": "1479397873",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本钢琴流行乐队 Official胡子男dism 2019 年的现象级代表作，收录于专辑《Traveler》。它在标准流行歌曲框架内织入了异常绵密的和声进行、半音阶过渡与高频张力设计，堪称当代 J-Pop 编曲工业与旋律写作的示范之作。\n\n开场由清亮带有轻微延时混响的电吉他阿尔佩乔与扎实原声钢琴交替推进，贝斯线条极具流动感；主唱藤原聪明亮而富有金属光泽的假声/混声切换在副歌高音区稳稳咬合密集的鼓组加花与合成器垫底，全曲能量曲线如潮汐般层层蓄力。",
+      "listening_cue": "注意主歌进入预副歌时钢琴与清音吉他和弦走向的精妙转折，以及桥段后最后一遍副歌全频段爆发时主唱高音混声与鼓组切分的精准咬合。"
+    },
+    {
+      "position": 3,
+      "title": "Run Away with Me",
+      "artist": "Carly Rae Jepsen",
+      "album": "E•MO•TION",
+      "canonical_id": "Carly Rae Jepsen::Run Away with Me",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1442810074",
+        "song_id": "1442810074",
+        "storefront": "cn"
+      },
+      "analysis_summary": "加拿大歌手 Carly Rae Jepsen 2015 年广受乐评推崇的专辑《E•MO•TION》开篇曲，被视为 2010 年代复古合成器流行（Synth-Pop）复兴的里程碑——用毫无保留的旋律欢愉感与极高密度的 80 年代音色美学撑起整首歌的戏剧弧光。\n\n开篇一记极具辨识度、带空间混响的高亢萨克斯铜管主题瞬间确立听觉坐标，紧接着是宽厚饱满的模拟合成器铺底、80 年代标志性的门限混响（gated reverb）军鼓与弹性十足的合成器贝斯；副歌叠入多层人声和声与明亮高频合成器脉冲，将都市夜色中的疾驰感拉满。",
+      "listening_cue": "紧盯前奏萨克斯号角主题与厚重军鼓切入瞬间的声场打开方式，并在副歌段落分辨主唱人声外围立体声叠录的和声层次。"
+    },
+    {
+      "position": 4,
+      "title": "Leave The Door Open",
+      "artist": "Silk Sonic, Bruno Mars & Anderson .Paak",
+      "album": "An Evening With Silk Sonic",
+      "canonical_id": "Silk Sonic, Bruno Mars & Anderson .Paak::Leave The Door Open",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1612867242",
+        "song_id": "1612867242",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Bruno Mars 与 Anderson .Paak 联手组建的复古灵魂流行企划 Silk Sonic 2021 年首支主打单曲，完整复刻并现代化重塑了 1970 年代费城灵魂乐（Philly Soul）与柔情 R&B 流行乐的黄金制作标准。\n\n编曲采用极为奢华却不拥挤的真实乐器织体：颤音琴般的钟琴滑奏、丝绒质感的 Rhodes 电钢、松弛微醺的电吉他滑音、暖厚弦乐与 Anderson .Paak 极具摇摆呼吸感的实木鼓组共同托底；两位主唱一沙哑松弛、一清亮高亢，在多轨复调灵魂和声中形成充满戏剧性的声部应答。",
+      "listening_cue": "重点捕捉每次进入副歌前那记清亮钟琴下行滑音与和弦转调带来的丝滑推力，以及尾段两位主唱即兴转音与弦乐层层攀升的动态呼应。"
+    },
+    {
+      "position": 5,
+      "title": "Entre Dos Aguas",
+      "artist": "Paco de Lucía",
+      "album": "Entre Dos Aguas",
+      "canonical_id": "Paco de Lucía::Entre Dos Aguas",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1451208220",
+        "song_id": "1451208220",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】西班牙弗拉门戈吉他宗师 Paco de Lucía 1973 年即兴录制的经典器乐伦巴（Rumba Flamenca）名曲《Entre Dos Aguas》，它打破了传统弗拉门戈的封闭边界，以无歌词纯器乐姿态风靡欧洲主流听众群。\n\n两把弗拉门戈尼龙弦木吉他分工鲜明：伴奏吉他与手鼓（bongos）、掌拍与首次大胆引入的暖厚电贝斯稳稳构筑摇曳生姿的切分律动，Paco de Lucía 的主奏吉他则在中高频自由施展轮指、急速音阶跑动与轻重分明的扫弦技法，指尖触弦的木质瞬态清晰可闻。",
+      "listening_cue": "留意电贝斯低调稳重的低频脉冲如何与尼龙弦吉他的轻脆拨弦形成对话，并仔细聆听中后段吉他独奏由克制分解和弦逐步提速至密集轮指炫技的张力起伏。"
+    }
+  ]
+}
