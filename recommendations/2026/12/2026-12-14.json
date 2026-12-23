@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-14",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "最熟悉的陌生人",
+      "artist": "萧亚轩",
+      "album": "萧亚轩",
+      "canonical_id": "萧亚轩::最熟悉的陌生人",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/905208312",
+        "song_id": "905208312",
+        "storefront": "cn"
+      },
+      "analysis_summary": "萧亚轩 1999 年同名出道专辑中的成名代表作，由小柯作曲、Azlan Abu Hassan 编曲，是华语世纪末将欧美 R&B 律动与东方抒情旋律完美嫁接的典范之作。\n\n前奏清亮柔润的尼龙弦木吉他拨弦与轻巧沙锤确立起都市夜色质感，随后厚实温暖的电子贝斯与切分鼓点带入副歌；萧亚轩标志性的低沉磁性中低音区极其稳健，不靠过度炫技的高音，仅凭微小的气声收放便把疏离与眷恋描绘得丝丝入扣。",
+      "listening_cue": "重点留意副歌第一句前鼓点与吉他短暂抽空的呼吸感，以及萧亚轩在中低音区那份干净利落却暗藏暖度的共鸣厚度。"
+    },
+    {
+      "position": 2,
+      "title": "I Wanna Dance with Somebody (Who Loves Me)",
+      "artist": "Whitney Houston",
+      "album": "Whitney",
+      "canonical_id": "Whitney Houston::I Wanna Dance with Somebody (Who Loves Me)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/840431935",
+        "song_id": "840431935",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Whitney Houston 1987 年专辑《Whitney》的首支冠军单曲，由 Narada Michael Walden 制作，是 80 年代流行舞曲工业精致度的绝对标杆。整首歌把明快的合成器律动与震撼人心的福音灵魂乐唱功无缝结合。\n\n明亮跳跃的合成贝斯、标志性的手鼓/打击乐推进与清脆铜管合成音色从第一秒就充满弹性；歌曲后半段经典的大二度升调设计配合 Whitney 近乎无上限的胸腔穿透力与花腔装饰，将欢愉感推向巅峰。",
+      "listening_cue": "细听歌曲尾段升调后鼓组加花与铜管齐鸣的爆发瞬间，以及 Whitney 在长音中依然清晰稳健的颤音控制。"
+    },
+    {
+      "position": 3,
+      "title": "vampire",
+      "artist": "Olivia Rodrigo",
+      "album": "GUTS (spilled)",
+      "canonical_id": "Olivia Rodrigo::vampire",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1736995100",
+        "song_id": "1736995100",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Olivia Rodrigo 2023 年专辑《GUTS》的先锋主打，也是近年来少见采用层层递进剧场结构（近乎三幕剧）的欧美流行冠军曲。她和制作人 Dan Nigro 大胆地从极简钢琴谣曲一路加速炸裂至失真流行摇滚。\n\n开篇仅有一架略带房间混响的立式钢琴伴随近距离人声低吟，第二段主歌悄悄引入紧凑鼓点与暗流贝斯；直至副歌爆发、桥段节奏陡然切换为急促的摇滚四四拍推进，失真吉他与密集鼓组彻底释放出青春的锋利与愤怒。",
+      "listening_cue": "感受全曲速度与织体从静谧 3/4 感受逐步过渡到激烈直线摇滚节奏的过程，特别留意每次钢琴和弦力度加重的细节。"
+    },
+    {
+      "position": 4,
+      "title": "Rocket Man (I Think It's Going to Be a Long Long Time)",
+      "artist": "Elton John",
+      "album": "Honky Château (Bonus Track Version)",
+      "canonical_id": "Elton John::Rocket Man (I Think It's Going to Be a Long Long Time)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440910931",
+        "song_id": "1440910931",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Elton John 1972 年经典专辑《Honky Château》中的不朽杰作，以太空宇航员的孤独视角映照日常生活的疏离。制作人 Gus Dudgeon 与乐队在法国城堡录音室里赋予了这首歌极具空气感的梦幻音场。\n\n主歌由晶莹清亮的电钢与木吉他铺出失重般的寂寥感，随后进入副歌时厚实温暖的合成器垫音、高音假声和声与踏板钢吉他（pedal steel）滑音缓缓展开，把听众直接拉进无垠星海的苍茫与温柔之中。",
+      "listening_cue": "留意副歌背景下极其细腻的滑音吉他与层叠假声和声，感受它们如何在左右声道营造出辽阔的失重太空空间感。"
+    },
+    {
+      "position": 5,
+      "title": "Libertango",
+      "artist": "阿斯托尔・皮亚佐拉",
+      "album": "Libertango - Buenos Aires Hora Cero",
+      "canonical_id": "阿斯托尔・皮亚佐拉::Libertango",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/376141820",
+        "song_id": "376141820",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】阿根廷新探戈（Nuevo Tango）革新人阿斯托尔・皮亚佐拉 1974 年写就的划时代杰作，歌名结合了“自由（Libertad）”与“探戈（Tango）”，彻底打破传统舞厅探戈的保守框架，融入巴洛克对位与爵士即兴张力。\n\n全曲由急促咬合的 3+3+2 切分重音脉冲驱动，班多钮手风琴（bandoneón）锐利、呼吸感十足的金属风箱音色在前面领跑，与低音提琴拨弦和尖锐的弦乐切分紧密缠绕，听感冷峻、性感且充满奔涌的生命力。",
+      "listening_cue": "试着默数全曲极具标志性的 3-3-2 切分重音律动，重点捕捉班多钮手风琴风箱拉合时的呼吸摩擦与锐利颗粒感。"
+    }
+  ]
+}
