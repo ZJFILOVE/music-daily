@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-12",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "勇气",
+      "artist": "梁静茹",
+      "album": "勇气",
+      "canonical_id": "梁静茹::勇气",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1692291089",
+        "song_id": "1692291089",
+        "storefront": "cn"
+      },
+      "analysis_summary": "梁静茹 2000 年第二张个人专辑同名主打，也是千禧年华语流行史上辨识度最高的抒情金曲之一。光良谱写的旋律线条看似平缓，实则在副歌处通过音域跃升迅速累积出克制而坚定的情感推进，奠定了梁静茹长达二十余年的暖心叙事气质。\n\n编曲采用经典的原声钢琴与弦乐群对话结构，主歌几乎只留干净的钢琴分解和弦衬托近麦呼吸感，副歌鼓组与温暖弦乐适时托底；梁静茹微带沙哑的胸声起音与清澈头腔换声自然衔接，让整首作品既亲密又开阔。",
+      "listening_cue": "留意主歌最后一句到副歌第一拍之间鼓组轻盈切入的瞬间，以及副歌尾段弦乐长音如何把人声托举到更明亮的声场位置。"
+    },
+    {
+      "position": 2,
+      "title": "Good Luck, Babe!",
+      "artist": "Chappell Roan",
+      "album": "Good Luck, Babe! - Single",
+      "canonical_id": "Chappell Roan::Good Luck, Babe!",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1737497080",
+        "song_id": "1737497080",
+        "storefront": "cn"
+      },
+      "analysis_summary": "2024 年欧美流行乐坛最具现象级爆发力的单曲之一，Chappell Roan 用极具戏剧张力的 80 年代新浪潮合成器流行语汇，重塑了当代流行音乐的舞台感与情绪浓度。制作人 Dan Nigro 在复古质感与现代响度之间取得了极佳平衡。\n\n前奏由晶莹的合成器铺底与弹性十足的贝斯脉冲拉开帷幕，副歌阶段层叠混响的鼓点与高亢锐利的假声转音（yodel-like flip）瞬间引爆情绪；桥段刻意拉升半音并逐渐加速收缩的编排，营造出几乎令人屏息的戏剧情境。",
+      "listening_cue": "重点捕捉副歌高音处灵巧的真假声瞬切，以及尾声阶段整首歌速度与音高同步微妙放缓、仿佛磁带渐停的戏剧收束。"
+    },
+    {
+      "position": 3,
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "album": "ABBA Gold: Greatest Hits",
+      "canonical_id": "ABBA::Dancing Queen",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1422648513",
+        "song_id": "1422648513",
+        "storefront": "cn"
+      },
+      "analysis_summary": "瑞典传奇组合 ABBA 1976 年问世的全球舞池圣歌，几乎代表了欧洲迪斯科流行制作工艺的巅峰。看似轻松雀跃的舞曲外壳之下，Benny Andersson 与 Björn Ulvaeus 埋入了异常精妙的和声转调与钢琴滚奏。\n\n著名的开场是先经过剪辑直入一段滑音钢琴（glissando），随后温暖明亮的合成弦乐与四四拍底鼓稳步推进；Agnetha 与 Frida 几乎无懈可击的双声部齐唱被赋予厚实而清脆的“声墙”质感，让每个副歌都像聚光灯骤然点亮舞池中央。",
+      "listening_cue": "细听钢琴与弦乐在主歌背景中不断交错的精细装饰音，感受双女声在长音尾端那近乎丝绒般统一的共鸣光泽。"
+    },
+    {
+      "position": 4,
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "album": "Lover",
+      "canonical_id": "Taylor Swift::Cruel Summer",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1468058171",
+        "song_id": "1468058171",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Taylor Swift 2019 年专辑《Lover》中的核心流行佳作，并在发行数年后凭借巡演与口碑逆袭登顶榜单。与 Jack Antonoff 联手打造的这首合成器流行单曲，把夏夜燥热与情感失控写进紧凑窒息的节拍框架。\n\n全曲由急促闪烁的模拟合成器低音脉冲与干脆的电子鼓点驱动，副歌以宽阔的声码器垫音衬托层层叠加的旋律钩子；桥段极简收束后人声情绪骤然爆发，形成整首歌最具辨识度的高能宣泄时刻。",
+      "listening_cue": "留意主歌里细微的合成器拨弦与人声切分如何制造紧迫感，以及桥段从低语逐步推向嘶哑呐喊的动态跨度。"
+    },
+    {
+      "position": 5,
+      "title": "Autumn Leaves",
+      "artist": "Cannonball Adderley",
+      "album": "Somethin' Else (The Rudy Van Gelder Edition Remastered)",
+      "canonical_id": "Cannonball Adderley::Autumn Leaves",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/724730318",
+        "song_id": "724730318",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】录于 1958 年、发行于 Blue Note 厂牌传奇专辑《Somethin' Else》中的《Autumn Leaves》，堪称硬波普爵士史上最具画面感的经典演绎之一。阵容豪华到近乎奢华：Cannonball Adderley 任领队，Miles Davis 亲临客串吹奏小号，Hank Jones 弹奏钢琴，Sam Jones 贝斯与 Art Blakey 鼓组保驾护航。\n\nVan Gelder 标志性的近距离立体声录音保留了每件乐器温润的木质共鸣与空气感。开场低沉循环的贝斯固定音型（ostinato）迅速铺开秋夜微凉气氛，随后 Miles 戴着 Harmon 弱音器的小号幽幽切入，紧接着 Adderley 饱满圆润的中音萨克斯如暖流般展开即兴。",
+      "listening_cue": "重点对比 Miles Davis 弱音小号的孤冷金属光泽，与 Cannonball Adderley 中音萨克斯宽厚松弛的连音线之间的音色反差。"
+    }
+  ]
+}
