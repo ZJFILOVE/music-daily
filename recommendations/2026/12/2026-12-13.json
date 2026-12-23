@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-13",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Shinunoga E-Wa",
+      "artist": "藤井风",
+      "album": "HELP EVER HURT NEVER",
+      "canonical_id": "藤井风::Shinunoga E-Wa",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1505498792",
+        "song_id": "1505498792",
+        "storefront": "cn"
+      },
+      "analysis_summary": "藤井风 2020 年首张专辑《HELP EVER HURT NEVER》中的代表曲，后来凭借极强的舞台表现力与跨文化传播力在全球流媒体走红。它巧妙地将昭和歌谣的旋律戏剧性、R&B 律动与极简钢琴构思融于一体。\n\n前奏是一段带有爵士和弦色彩的清亮钢琴独奏，随后沉稳的电子低音与干脆的鼓点切入，刻意拉开的留白让藤井风醇厚而略带懒散的男中低音占据声场正中；间奏钢琴华彩与弦乐垫音迅速拉高华丽度，反差感极强。",
+      "listening_cue": "体会钢琴和弦在主歌与副歌之间从爵士切分转为宽广抒情的色彩变化，并留意低音贝斯在副歌空拍处的精准点缀。"
+    },
+    {
+      "position": 2,
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "album": "Short n' Sweet",
+      "canonical_id": "Sabrina Carpenter::Espresso",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1752214923",
+        "song_id": "1752214923",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Sabrina Carpenter 2024 年横扫欧美夏日的现象级单曲，收录于专辑《Short n' Sweet》。它以复古法式 Filter-House / Nu-Disco 的轻快光泽为骨架，成为当年最令人上瘾的流行小品之一。\n\n全曲核心是一段极具弹性的清音电吉他短句与俏皮跳跃的合成贝斯线条，配合略带复古滤镜的鼓点与清爽和声；Sabrina 用近乎窃语却又满载自信的吐字方式贴着节拍滑行，毫不费力地托出整首歌阳光海滩般的惬意氛围。",
+      "listening_cue": "重点聆听贯穿全曲那段带轻微合唱效果的电吉他切分 riff，以及副歌尾端叠录和声营造的轻盈空气感。"
+    },
+    {
+      "position": 3,
+      "title": "September",
+      "artist": "Earth, Wind & Fire",
+      "album": "The Best Of Earth, Wind & Fire Vol. 1",
+      "canonical_id": "Earth, Wind & Fire::September",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1456623340",
+        "song_id": "1456623340",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Earth, Wind & Fire 1978 年录制的灵魂乐/放克不朽杰作，几乎在任何年代都能瞬间点亮情绪。制作人 Maurice White 与编曲团队将铜管群的精密爆发力与极富弹性的律动感打磨到教科书级别。\n\n开场干净的吉他拨弦与军鼓滚奏直接把人推入热烈欢腾的派对场景，紧接着 Phenix Horns 标志性的亮丽铜管齐奏与切分贝斯咬合得严丝合缝；Maurice White 温暖的领唱与 Philip Bailey 清越的假声在副歌处形成极具光辉感的高低声部呼应。",
+      "listening_cue": "留意铜管组每次短促齐奏与电贝斯拍击音之间的精妙呼应，以及副歌多重声部叠加时宽阔饱满的模拟立体声场。"
+    },
+    {
+      "position": 4,
+      "title": "Kill Bill",
+      "artist": "SZA",
+      "album": "SOS",
+      "canonical_id": "SZA::Kill Bill",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1657869393",
+        "song_id": "1657869393",
+        "storefront": "cn"
+      },
+      "analysis_summary": "SZA 2022 年神专《SOS》中最具流媒体统治力的单曲之一，与制作人 Carter Lang、Rob Bisel 共同打造出极具反差美学的暗黑复古 R&B。轻快温柔的复古灵魂乐壳子里藏着极其坦诚戏谑的叙事。\n\n编曲以温暖微微失真的电钢和弦、弹性低音与略带 Lo-Fi 颗粒感的鼓组构成极简框架，偶尔点缀的钟琴与长笛质感让音场显得俏皮而诡谲；SZA 细腻、略带沙哑的尾音控制与慵懒切分咬字，使整首歌既抓耳又耐听。",
+      "listening_cue": "细听背景中隐约游走的高音长笛/合成器装饰线条，感受温暖柔和的伴奏音色如何衬托人声冷静克制的反差情绪。"
+    },
+    {
+      "position": 5,
+      "title": "Trois Gymnopédies: No. 1, Lent et douloureux",
+      "artist": "亚历山大・萨洛",
+      "album": "Satie: Avant-dernières pensées",
+      "canonical_id": "亚历山大・萨洛::Trois Gymnopédies: No. 1, Lent et douloureux",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/300887808",
+        "song_id": "300887808",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】法国作曲家 Erik Satie 写于 1888 年的《第一首吉诺佩蒂舞曲》，是现代环境音乐与极简主义钢琴美学的遥远源头。法国钢琴家亚历山大・萨洛（Alexandre Tharaud）在 2008 年的录音以极具透明度的踏板控制闻名。\n\n全曲由缓慢摇曳的三拍子低音和弦与悬浮在上方、近乎无重力的单音旋律构成；没有戏剧性的高潮与繁复技巧，只有琴槌落下后木质共鸣箱中缓缓扩散又自然消散的泛音，非常适合在周末深夜彻底放空思绪。",
+      "listening_cue": "把音量略微调轻，专注于每一个长音和弦余韵自然衰减时的房间空气感，以及左手低音与右手旋律之间温柔的悬浮距离。"
+    }
+  ]
+}
