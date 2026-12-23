@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-17",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "嘿",
+      "artist": "王菲",
+      "album": "是名王菲 - EP",
+      "canonical_id": "王菲::嘿",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6843855164",
+        "song_id": "6843855164",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今日继续《是名王菲 - EP》专题连载，带来专辑中的第三首人声曲目《嘿》（user_requested_artist_cooldown_override）。它与前一日的《嗯》形成奇妙的姊妹呼应，以看似随意的招呼声为起点，展开一段极具王菲个人印记的声景漫游。\n\n制作刻意避开繁复华丽的商业流行套路，用细腻的颗粒感织体与疏朗空间托举人声；王菲清冷而略带笑意的声线在句与句之间自如切换，既没有刻意渲染悲欢，却总能在轻描淡写间触动心底微妙的共鸣。",
+      "listening_cue": "留意歌中轻盈的声场呼吸与王菲标志性的气声起落，体会那种“不刻意用力却余味十足”的克制演绎。"
+    },
+    {
+      "position": 2,
+      "title": "Houdini",
+      "artist": "Dua Lipa",
+      "album": "Houdini - Single",
+      "canonical_id": "Dua Lipa::Houdini",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1714502827",
+        "song_id": "1714502827",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Dua Lipa 2023 年底回归单曲，由 Tame Impala 灵魂人物 Kevin Parker 联手 Danny L Harle 共同操刀制作，把迷幻摇滚的浓烈模拟音色精准嫁接到时尚尖锐的欧式迪斯科舞曲骨架上。\n\n沉重富有弹性的合成贝斯、清脆跳跃的迷幻键盘短句与干脆有力的鼓机拍点瞬间勾勒出深夜舞池的张力；中后段极具 Kevin Parker 风格的迷幻合成器独奏与节奏骤变，赋予了这首主流流行曲罕见的实验野心。",
+      "listening_cue": "重点捕捉歌曲中后段进入纯器乐迷幻过门时模拟合成器滤波器开合的酸性音色，感受低频贝斯一路稳稳托底的推动力。"
+    },
+    {
+      "position": 3,
+      "title": "West End Girls",
+      "artist": "Pet Shop Boys",
+      "album": "Please: Further Listening 1984-1986 (Deluxe Edition) [2018 Remaster]",
+      "canonical_id": "Pet Shop Boys::West End Girls",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1321155903",
+        "song_id": "1321155903",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国电子流行双人组 Pet Shop Boys 1985 年底发行、1986 年登顶英美两地的经典之作，也是 80 年代冷峻都会流行美学最具代表性的作品之一，将合成器流行、早期说唱念白与伦敦雾夜氛围融于一炉。\n\n缓慢而充满悬念的模拟合成贝斯与宽阔宏大的合成弦乐垫音奠定出电影感十足的夜景框架；Neil Tennant 极度冷静克制、几乎带点书卷气的半说半唱与副歌温暖浮动的和声形成强烈戏剧反差。",
+      "listening_cue": "细听前奏低沉神秘的街道环境氛围与渐入的合成铜管/小号独奏线条，感受整首歌从容不迫的深夜都会电影质感。"
+    },
+    {
+      "position": 4,
+      "title": "Viva La Vida",
+      "artist": "Coldplay",
+      "album": "Viva La Vida or Death and All His Friends",
+      "canonical_id": "Coldplay::Viva La Vida",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1122773680",
+        "song_id": "1122773680",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Coldplay 2008 年专辑同名核心单曲，也是乐队告别早期英伦摇滚钢琴底色、大胆迈向宏大交响流行的一次华丽蜕变。由 Brian Eno 等大师联合制作，全曲几乎抛弃了传统电吉他主导框架。\n\n标志性的八分音符急促弦乐齐奏从第一拍就铺开壮丽史诗画卷，搭配厚重的大鼓（timpani/bass drum）与教堂钟声，层层叠加的合唱男声“Oh-oh-oh”极具煽动性；Chris Martin 明亮直率的主唱在宽阔的管弦乐声场中稳步推进。",
+      "listening_cue": "留意弦乐声部与低音大鼓在副歌处的精准咬合，以及背景教堂钟声如何悄然增添全曲的宿命感与空间纵深。"
+    },
+    {
+      "position": 5,
+      "title": "Nuvole Bianche",
+      "artist": "鲁多维科・艾奥迪",
+      "album": "Peaceful Piano",
+      "canonical_id": "鲁多维科・艾奥迪::Nuvole Bianche",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440718584",
+        "song_id": "1440718584",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】意大利作曲家兼钢琴家鲁多维科・艾奥迪 2004 年发表的经典独奏钢琴曲，意为“白云”。作为当代新古典（Neoclassical）与极简钢琴领域传播最广的作品之一，它以如诗般的循环琶音治愈了无数听众。\n\n全曲由左手温柔滚动的三和弦分解音型缓缓展开，右手高音区轻盈如微风般的旋律线条随着段落推进逐步变得饱满厚实；无需复杂技巧或剧烈冲突，仅凭精细的力度梯度与踏板共鸣，便在琴键上勾勒出云层流动的宁静光影。",
+      "listening_cue": "细听左手不断重复却始终微调力度的分解和弦，感受旋律在三次主要循环中如何一步步积蓄出清澈而不煽情的温暖高潮。"
+    }
+  ]
+}
