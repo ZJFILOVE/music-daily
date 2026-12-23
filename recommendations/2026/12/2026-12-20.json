@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-20",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "亲爱",
+      "artist": "王菲",
+      "album": "是名王菲 - EP",
+      "canonical_id": "王菲::亲爱",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6843855169",
+        "song_id": "6843855169",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今日继续《是名王菲 - EP》连载，迎来专辑中情感色调尤为柔和温暖的第五首人声曲目《亲爱》（user_requested_artist_cooldown_override）。如果说《雾》描绘的是清冷疏离的空气，《亲爱》则在同样通透克制的声景里多了一缕近在咫尺的体温。\n\n伴奏保持着一贯的精致极简，让温暖的弦乐/合成器垫音与细微的节奏律动轻轻托起主唱；王菲并不依赖夸张起伏来表达深情，仅凭轻柔自然的胸头腔转换与微笑般的咬字，就把亲密感写得无比澄澈动人。",
+      "listening_cue": "留意人声在柔和伴奏包裹中的清晰结像，以及句尾轻声滑落时那份毫无防备的温柔与松弛。"
+    },
+    {
+      "position": 2,
+      "title": "Image",
+      "artist": "Magdalena Bay",
+      "album": "Imaginal Disk",
+      "canonical_id": "Magdalena Bay::Image",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1751414761",
+        "song_id": "1751414761",
+        "storefront": "cn"
+      },
+      "analysis_summary": "独立电子流行双人组 Magdalena Bay 2024 年口碑爆棚的概念专辑《Imaginal Disk》主打单曲。它把 80 年代复古科幻合成器、千禧年 Y2K 舞曲质感与现代迷幻流行制作无缝融合，闪烁着奇幻耀眼的光彩。\n\n全曲从晶莹流动的模拟合成器与略带复古颗粒感的低音脉冲起步，中段精准引入富有弹性的迪斯科贝斯与爆发力十足的鼓组填充；Mica Tenenbaum 梦幻轻盈的嗓音在宽阔奇诡的音色万花筒中优雅穿梭。",
+      "listening_cue": "重点捕捉副歌前后低频贝斯切换与模拟合成器滤波器 sweeps 营造的眩晕快感，以及多层次和声营造的星际空间感。"
+    },
+    {
+      "position": 3,
+      "title": "Love On Top",
+      "artist": "Beyoncé",
+      "album": "4 (Expanded Edition)",
+      "canonical_id": "Beyoncé::Love On Top",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/626205216",
+        "song_id": "626205216",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Beyoncé 2011 年专辑《4》中最具愉悦感与技术含量的复古灵魂乐单曲。她向 80 年代经典 Motown 与 New Edition 风格的华丽 R&B 致敬，用几乎令人瞠目结舌的声乐耐力与控制力点燃全场。\n\n轻快跳跃的合成器开场与清脆铜管齐奏立刻带来阳光般的活力，干净弹性极佳的电贝斯与稳健鼓组一路托底；最传奇的是歌曲后半段连续四次无间断升调（modulations），Beyoncé 的真假声高音却一次比一次更加亮丽从容。",
+      "listening_cue": "试着跟随尾段那四次令人热血沸腾的连续半音升调，感受铜管组与主唱高音共同向上攀升的耀眼能量。"
+    },
+    {
+      "position": 4,
+      "title": "Pink + White",
+      "artist": "Frank Ocean",
+      "album": "Blonde",
+      "canonical_id": "Frank Ocean::Pink + White",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1146195714",
+        "song_id": "1146195714",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Frank Ocean 2016 年世纪神专《Blonde》中最具治愈光感的代表作之一，与 Pharrell Williams 联合制作。全曲宛如一段被温暖午后阳光浸润的胶片记忆，在怀旧 R&B 与迷离梦境间自由呼吸。\n\n微弱失真的复古电钢琴、柔和跳跃的木吉他与极具灵动感的爵士风弦乐安排，铺排出轻盈而略带晃动的律动基底；Frank Ocean 温柔略带颗粒感的嗓音舒缓游走，尾声隐约浮现的 Beyoncé 和声更添一抹圣洁余韵。",
+      "listening_cue": "细听伴奏中低音钢琴与柔和弦乐群之间略带慵懒的微延迟感，以及尾段极其克制空灵的女声和声点缀。"
+    },
+    {
+      "position": 5,
+      "title": "Nocturnes, Op. 9: No. 2 in E-Flat Major",
+      "artist": "阿图尔・鲁宾斯坦",
+      "album": "Chopin: Nocturnes",
+      "canonical_id": "阿图尔・鲁宾斯坦::Nocturnes, Op. 9: No. 2 in E-Flat Major",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/594180660",
+        "song_id": "594180660",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】肖邦最家喻户晓的钢琴诗篇《降 E 大调夜曲 Op. 9 No. 2》，由 20 世纪最伟大的肖邦诠释大师之一阿图尔・鲁宾斯坦在 1967 年录制。这份录音兼具黄金时代的丰润音色与毫不矫饰的贵族优雅。\n\n左手持续不断地奏出温和摇曳的八分音符三拍子伴奏，右手如美声歌剧女高音般唱出绵延悠长的旋律线条，每一次再现都增添更精致璀璨的花腔装饰音（ornaments）；鲁宾斯坦极富分寸的弹性速度（rubato）让整首作品像呼吸般自然流动。",
+      "listening_cue": "重点聆听右手旋律每次重现时日益丰富的颤音与小装饰音变化，感受鲁宾斯坦如何把钢琴弹奏出人声般的温暖歌唱性。"
+    }
+  ]
+}
