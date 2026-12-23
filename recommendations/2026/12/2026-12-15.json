@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-15",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "尘埃",
+      "artist": "王菲",
+      "album": "是名王菲 - EP",
+      "canonical_id": "王菲::尘埃",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6843855162",
+        "song_id": "6843855162",
+        "storefront": "cn"
+      },
+      "analysis_summary": "王菲 2026 年 12 月 15 日惊喜上线的全新 EP《是名王菲 - EP》中的焦点人声曲目，标志着她在沉寂多年后以极度松弛、轻盈而通透的姿态重新回归录音室作品序列。作为本轮 EP 连续推荐的首发，它为整张作品确立了澄澈、不争不抢的美学基调。\n\n编曲有意退后至极简与透明的维度，让空间感与微弱的环境泛音成为隐形乐器；王菲褪去了早年强烈的戏剧锋芒，声音更像一缕掠过冬日窗棂的薄光，微弱的鼻腔共鸣与自然气声在句尾轻巧散开，余韵悠长。",
+      "listening_cue": "建议佩戴耳机在安静环境下聆听，重点捕捉人声周围纤毫毕现的空气混响，以及每个乐句尾端轻巧收束的呼吸留白。"
+    },
+    {
+      "position": 2,
+      "title": "Sexy to Someone",
+      "artist": "Clairo",
+      "album": "Charm",
+      "canonical_id": "Clairo::Sexy to Someone",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1742301417",
+        "song_id": "1742301417",
+        "storefront": "cn"
+      },
+      "analysis_summary": "独立流行才女 Clairo 2024 年广受好评的专辑《Charm》主打曲，携手复古灵魂乐制作人 Leon Michels 在纽约全模拟录音棚录制完成，散发着温暖褪色的 70 年代柔和摇滚与灵魂流行光泽。\n\n干爽略带闷感的真实套鼓、圆润的电贝斯与如绒布般的古旧键盘和弦铺出极度舒适的摇摆基底；Clairo 贴近麦克风的柔和轻声唱腔自然融进乐器纹理之中，没有过度抛光的现代锐度，反而越听越有黑胶温度。",
+      "listening_cue": "留意木管长笛与复古电子琴在间奏中若隐若现的点缀，体会全模拟磁带录音特有的松弛微暖与中频厚度。"
+    },
+    {
+      "position": 3,
+      "title": "Time After Time",
+      "artist": "Cyndi Lauper",
+      "album": "She's So Unusual",
+      "canonical_id": "Cyndi Lauper::Time After Time",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/400603695",
+        "song_id": "400603695",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Cyndi Lauper 1983 年首张神专《She's So Unusual》中最具永恒魅力的抒情经典，证明了她不止于古灵精怪的舞曲形象，更拥有直击人心的旋律写作与情感穿透力。\n\n前奏由晶莹剔透的电子钟琴与柔和清音吉他拉开静谧序幕，紧接着轻盈稳定的鼓点与温暖合成器长音铺陈出深夜公路般的陪伴感；Cyndi 用极度真诚、略带颤抖与沙哑质感的嗓音层层托出副歌，克制而滚烫。",
+      "listening_cue": "重点捕捉副歌那组清脆的延迟电吉他拨弦与柔和合成器垫音的交织，以及 Cyndi 在高音长句中收放自如的真假声过渡。"
+    },
+    {
+      "position": 4,
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "album": "After Hours",
+      "canonical_id": "The Weeknd::Blinding Lights",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1499386265",
+        "song_id": "1499386265",
+        "storefront": "cn"
+      },
+      "analysis_summary": "The Weeknd 2019 年发行、横扫全球榜单并改写历史纪录的超级单曲，与制作人 Max Martin、Oscar Holter 共同把 80 年代 Synthwave 暗夜霓虹美学推向当代流行的绝对主流。\n\n从开场渐入的迷幻合成器长音到那段一听即辨的复古主音合成器旋律钩子，全曲以高速奔驰的鼓机节奏制造出肾上腺素飙升的午夜飞驰感；Abel 极具穿透力的清亮高音在宽阔混响中掠过低频脉冲，冷冽、孤独却令人沉醉。",
+      "listening_cue": "体会主歌与副歌之间复古主音合成器 riff 的能量蓄力，以及混音中鼓组低频瞬态与宽广立体声混响的干净分离。"
+    },
+    {
+      "position": 5,
+      "title": "Gabriel's Oboe",
+      "artist": "埃尼奥・莫里康内",
+      "album": "The Mission (Original Sound Track from the Film)",
+      "canonical_id": "埃尼奥・莫里康内::Gabriel's Oboe",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/714408605",
+        "song_id": "714408605",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】意大利电影配乐巨匠埃尼奥・莫里康内 1986 年为电影《教会》（The Mission）创作的不朽主题曲，堪称 20 世纪下半叶最纯净动人的独奏管乐配乐之一。\n\n全曲以一段宛如祈祷般澄澈而带有一丝悲悯的独奏双簧管旋律缓缓展开，随后温暖低沉的大提琴与弦乐群如薄雾般逐渐包裹上来；没有冗杂的配器炫技，只凭旋律线条本身的崇高弧度与极致的呼吸控制便足以令人动容。",
+      "listening_cue": "细听双簧管独奏在长音处的微小音量起伏（crescendo/decrescendo），感受它与背后弦乐和声缓缓融合的圣洁空间感。"
+    }
+  ]
+}
