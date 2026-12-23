@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-18",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "雾",
+      "artist": "王菲",
+      "album": "是名王菲 - EP",
+      "canonical_id": "王菲::雾",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6843855166",
+        "song_id": "6843855166",
+        "storefront": "cn"
+      },
+      "analysis_summary": "周五继续《是名王菲 - EP》连载，迎来氛围感尤为浓郁的第四首曲目《雾》（user_requested_artist_cooldown_override）。相比前几首轻巧的日常语气词，《雾》在音场与情绪上更偏向失重、弥漫与若有若无的冬日诗意。\n\n稀疏通透的编曲像一层薄纱般把声场推远，柔和的环境纹理与克制的节奏点缀制造出轻微的失焦感；王菲极具辨识度的空灵头腔与轻盈滑音恰如穿雾而过的微光，轮廓柔和却总能精准落在听者耳畔。",
+      "listening_cue": "重点体会混响空间里人声与伴奏纹理相互晕染的层次感，仿佛置身于清晨起雾的宽阔水面之上。"
+    },
+    {
+      "position": 2,
+      "title": "Abracadabra",
+      "artist": "Lady Gaga",
+      "album": "MAYHEM",
+      "canonical_id": "Lady Gaga::Abracadabra",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1837310871",
+        "song_id": "1837310871",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Lady Gaga 2025 年重磅专辑《MAYHEM》中的核心暗黑流行舞曲，标志性地宣告她回归早期《The Fame Monster》时期极具戏剧张力与俱乐部爆发力的电子流行美学。\n\n整首歌由沉重凌厉的四四拍合成贝斯、密集跳跃的欧式电子合成器与极具咒语感的重复节奏钩子驱动；Gaga 饱满富有爆发力的胸声主唱在冷硬工业节拍上收放自如，副歌瞬间点燃无拘无束的午夜舞池张力。",
+      "listening_cue": "留意主歌里层层叠加的短促合成器切分与鼓点收放，以及副歌爆发时厚重低频脉冲与宽阔立体声合唱的强烈对比。"
+    },
+    {
+      "position": 3,
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees",
+      "album": "Staying Alive (Original Motion Picture Soundtrack)",
+      "canonical_id": "Bee Gees::Stayin' Alive",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440900114",
+        "song_id": "1440900114",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Bee Gees 1977 年为电影《周末夜狂热》打造的迪斯科不朽圣歌，也是流行音乐史上节奏辨识度最高的开场之一。它证明了舞曲也可以兼具街头粗粝感与极其精妙的和声编排。\n\n招牌式的哑音电吉他切分、循环鼓点与弹性十足的低音贝斯构建出无可挑剔的步态律动（walking groove）；Barry Gibb 标志性的穿透力假声与兄弟三人的紧密和声叠加，搭配华丽铜管刺点，让整首歌充满永不褪色的自信动能。",
+      "listening_cue": "试着只听贝斯与鼓点在副歌背后的咬合精度，再感受清亮尖锐的假声主唱如何在铜管组间隙自由穿行。"
+    },
+    {
+      "position": 4,
+      "title": "Toxic",
+      "artist": "布兰妮·斯皮尔斯",
+      "album": "In the Zone",
+      "canonical_id": "布兰妮·斯皮尔斯::Toxic",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/251948354",
+        "song_id": "251948354",
+        "storefront": "cn"
+      },
+      "analysis_summary": "布兰妮・斯皮尔斯 2003 年专辑《In the Zone》中的划时代单曲，由瑞典制作双人组 Bloodshy & Avant 操刀，被公认为 21 世纪流行制作工艺最惊艳的代表作之一，横扫格莱美与全球榜单。\n\n全曲最具辨识度的是那段采样自印度宝莱坞电影配乐的高音锐利弦乐滑音钩子，配合干脆凶狠的 surf-rock 低音吉他与电子节拍，营造出充满危险诱惑的间谍电影质感；布兰妮轻柔带气声却节奏极其精准的演绎，完美平衡了冷冽编曲。",
+      "listening_cue": "重点捕捉那组尖锐弯曲的标志性弦乐动机每次重现时的音色锐度，以及副歌底下干净利落的电子贝斯跳跃感。"
+    },
+    {
+      "position": 5,
+      "title": "Minor Swing",
+      "artist": "強哥萊哈特, Stéphane Grappelli & Le Quintette du Hot Club de France",
+      "album": "The Best of Django Reinhardt",
+      "canonical_id": "強哥萊哈特, Stéphane Grappelli & Le Quintette du Hot Club de France::Minor Swing",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/696823876",
+        "song_id": "696823876",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】1937 年录于巴黎的吉普赛爵士（Jazz Manouche）绝对图腾。吉他天才強哥・莱哈特（Django Reinhardt）左手仅凭两根完好手指便奏出了令后世吉他手惊叹不已的疾速琶音与优雅摇摆。\n\n编制极度纯净：没有鼓组与铜管，仅靠两把节奏吉他干脆利落的“la pompe”切分伴奏与低音提琴撑起飞驰律动，前方由 Django 明亮清脆的原声吉他与 Stéphane Grappelli 丝滑灵动的小提琴交替独奏，充满复古巴黎酒馆的炽热生命力。",
+      "listening_cue": "细听节奏吉他手持续不断、类似蒸汽机车般的“la pompe”推进切分，以及小提琴与主音吉他之间默契十足的即兴接力。"
+    }
+  ]
+}
