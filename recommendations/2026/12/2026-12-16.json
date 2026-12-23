@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-16",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "嗯",
+      "artist": "王菲",
+      "album": "是名王菲 - EP",
+      "canonical_id": "王菲::嗯",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6843855163",
+        "song_id": "6843855163",
+        "storefront": "cn"
+      },
+      "analysis_summary": "延续昨日《尘埃》的全新 EP 专题，今天推荐王菲《是名王菲 - EP》中的《嗯》（按用户指定连续收录，user_requested_artist_cooldown_override）。单字歌名自带王菲独有的随性、留白与哲学意味，在华语流行曲库中几乎难寻同类。\n\n作品延续整张 EP 轻盈通透的声学质感，用极克制的器乐线条与微微浮动的时间感承载轻巧的旋律碎片；王菲近乎对话般的口语咬字与似笑非笑的松弛语气，把一个再日常不过的语气词演绎出微妙而迷人的空间层次。",
+      "listening_cue": "留意人声轻柔起音与微妙停顿之间的留白节奏，感受极简伴奏如何反过来放大每一个微小尾音的质感。"
+    },
+    {
+      "position": 2,
+      "title": "Apple",
+      "artist": "Charli xcx",
+      "album": "BRAT",
+      "canonical_id": "Charli xcx::Apple",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1739080645",
+        "song_id": "1739080645",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Charli xcx 2024 年风靡全球的文化现象级专辑《BRAT》中最具流行旋律亲和力的一首单曲。相比专辑中更硬核锋利的俱乐部舞曲，制作人 A. G. Cook 与 Linus Wiklund 在这首歌里把失真合成器与朗朗上口的欧式流行钩子揉合得恰到好处。\n\n略带怀旧颗粒感的合成器琶音、干脆直接的四四拍底鼓与微微失真的副歌合成贝斯形成鲜明的轻快律动；Charli 经过精细处理的冷感电音人声与层叠和声彼此交织，在派对能量下隐隐透出一丝酸涩的自省。",
+      "listening_cue": "重点聆听副歌背景下清脆跳动的模拟合成器琶音，以及人声切分与鼓点瞬态之间紧致果断的推进感。"
+    },
+    {
+      "position": 3,
+      "title": "Enjoy the Silence",
+      "artist": "Depeche Mode",
+      "album": "Violator  The 12\" Singles",
+      "canonical_id": "Depeche Mode::Enjoy the Silence",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1612544004",
+        "song_id": "1612544004",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国电子摇滚传奇 Depeche Mode 1990 年神专《Violator》的巅峰主打，也是流行音乐史上将暗黑哥特美学与极简舞曲节奏融合得最成功的杰作之一。原本由 Martin Gore 写成的风琴谣曲，在 Alan Wilder 的重构下焕发出震撼能量。\n\n全曲最经典的标识是那段由清音电吉他奏出的冷冽单音旋律动机，与深沉脉冲的模拟合成贝斯和厚重鼓机交错咬合；Dave Gahan 低沉克制却极富磁性的男中音宛如深夜低语，在静谧与狂热之间精准穿梭。",
+      "listening_cue": "捕捉每次电吉他冷冽主题乐句重现时声场的骤然清晰，以及合成器铺底如何把寂静本身雕塑出极具压迫感的立体厚度。"
+    },
+    {
+      "position": 4,
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "album": "Harry's House",
+      "canonical_id": "Harry Styles::As It Was",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1615585008",
+        "song_id": "1615585008",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Harry Styles 2022 年横扫全球的专辑《Harry's House》首发单曲，在明亮清脆的 Synth-Pop 外壳下巧妙藏入成长与变迁的轻微失落感，呈现出极为耐听的轻盈质感。\n\n晶莹跳跃的合成器主旋律动机与紧凑干脆的鼓组从前奏便一路疾驰，几乎不留停顿；暖色调的电吉他切分与偶尔点缀的铜管钟声托起柔和饱满的中频，Harry 温暖略带慵懒的嗓音轻松游走于快节奏脉冲之上。",
+      "listening_cue": "重点体会前奏合成器琶音与清脆鼓组无缝咬合的明快弹性，以及尾段钟声般的明亮高频装饰如何为全曲收尾。"
+    },
+    {
+      "position": 5,
+      "title": "Footprints",
+      "artist": "Wayne Shorter",
+      "album": "Adam's Apple",
+      "canonical_id": "Wayne Shorter::Footprints",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1443300509",
+        "song_id": "1443300509",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】次中音萨克斯大师兼作曲鬼才 Wayne Shorter 1966 年专辑《Adam's Apple》中的不朽代表作，后波普爵士（Post-Bop）作曲艺术的教科书级范例。\n\n全曲由 Reggie Workman 深沉迷人、极具辨识度的 6/8 拍固定贝斯低音驱动，Elvin Jones 松弛而充满切分张力的鼓刷与镲片在四周自由呼吸，Herbie Hancock 的钢琴和弦点缀其间；Wayne Shorter 富有哲学感与留白的萨克斯线条在宽阔的小调和声中盘旋，神秘而优雅。",
+      "listening_cue": "试着跟随低音贝斯那组循环往复的 6/8 拍三连音律动摇摆，细听萨克斯与钢琴如何在这个稳固的地面之上自由游弋。"
+    }
+  ]
+}
