@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-23",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "不无非",
+      "artist": "王菲",
+      "album": "是名王菲 - EP",
+      "canonical_id": "王菲::不无非",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/6843855230",
+        "song_id": "6843855230",
+        "storefront": "cn"
+      },
+      "analysis_summary": "今日迎来《是名王菲 - EP》特别连载的收官之作——EP 最后一首压轴人声曲目《不无非》（user_requested_artist_cooldown_override）。从《尘埃》《嗯》《嘿》《雾》《亲爱》一路走到《不无非》，六个简洁耐人寻味的标题构成了一次完整而通透的审美回归。\n\n歌名自带东方式思辨的轻盈与洒脱，编曲在极简留白中保留了微妙的声场厚度与流动律动；王菲不执着、不刻意、轻盈自若的声线，在微光般的空间余韵里为这张惊喜 EP 画下恰如其分的开放式句点。",
+      "listening_cue": "留意整首曲目从容不迫的收尾留白，不妨连同前五首作品一起回味王菲在整张 EP 中统一而通透的声音美学。"
+    },
+    {
+      "position": 2,
+      "title": "Messy",
+      "artist": "Lola Young",
+      "album": "This Wasn't Meant For You Anyway",
+      "canonical_id": "Lola Young::Messy",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1746042186",
+        "song_id": "1746042186",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国唱作新人 Lola Young 2024 年凭借惊人的真诚与感染力爆红欧美乐坛的代表作。它摒弃了过度精细修饰的商业流行外壳，以近乎粗粝坦白的另类灵魂流行姿态直击人心。\n\n编曲以复古暖色调的电吉他切分、沉稳弹性的贝斯与略带沙哑颗粒感的鼓组搭建出极具摇摆感的基底；Lola 充满爆发力、沙哑且极富情绪张力的英式嗓音从克制诉说逐步推向痛快宣泄，充满鲜活的生命力。",
+      "listening_cue": "细听主歌中干燥直接的吉他与鼓点留白，感受 Lola Young 在副歌边缘略带撕裂感的真实情绪张力。"
+    },
+    {
+      "position": 3,
+      "title": "Rush",
+      "artist": "Troye Sivan, PinkPantheress & Hyunjin",
+      "album": "Rush - Single",
+      "canonical_id": "Troye Sivan, PinkPantheress & Hyunjin::Rush",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1704603323",
+        "song_id": "1704603323",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Troye Sivan 2023 年夏日俱乐部流行代表作的特别联名版，汇聚了 PinkPantheress 的轻盈碎拍灵气与 Hyunjin 的鲜明声线，在汗水与霓虹交织的舞曲框架下散发着极致多巴胺能量。\n\n整首歌由沉重亢奋的四四拍 House 底鼓、闪亮清脆的钢琴和弦与极具煽动性的叠录男声合唱驱动；PinkPantheress 的甜美冷感气声切入让原本宏大热烈的舞池骤然多出了一抹精致轻巧的色彩对比。",
+      "listening_cue": "重点捕捉合唱段落宽阔立体的环绕声场，以及客串人声切入时鼓点节奏与高频音色的巧妙轻量化处理。"
+    },
+    {
+      "position": 4,
+      "title": "Cinderella",
+      "artist": "Remi Wolf",
+      "album": "Big Ideas",
+      "canonical_id": "Remi Wolf::Cinderella",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1736025864",
+        "song_id": "1736025864",
+        "storefront": "cn"
+      },
+      "analysis_summary": "加州古灵精怪的放克流行才女 Remi Wolf 2024 年专辑《Big Ideas》中的核心热单。她把 70 年代迪斯科铜管、复古灵魂乐吉他与充满戏谑色彩的现代流行制作融为一场五彩斑斓的声音派对。\n\n弹性惊人的放克电贝斯、耀眼的铜管齐奏与干脆清脆的打击乐铺出令人忍不住摇摆的律动地面；Remi Wolf 饱满多变、收放自如的灵魂乐嗓音在副歌处肆意滑行，听感明亮、外放且充满感染力。",
+      "listening_cue": "留意铜管组短促华丽的回应乐句与贝斯低音之间的默契卡点，感受整首歌宛如复古夏日嘉年华般的饱满色彩。"
+    },
+    {
+      "position": 5,
+      "title": "Partita No. 2 for Violin in D Minor, BWV 1004: V. Chaconne",
+      "artist": "希拉里・哈恩",
+      "album": "Hilary Hahn Plays Bach",
+      "canonical_id": "希拉里・哈恩::Partita No. 2 for Violin in D Minor, BWV 1004: V. Chaconne",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/278940198",
+        "song_id": "278940198",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】巴赫写给无伴奏独奏小提琴的终极圣殿《D 小调第二帕蒂塔：恰空》（Chaconne），由当代小提琴大师希拉里・哈恩在 17 岁时录就的传奇版本。一把琴、四根弦，却构筑出了超越交响乐队的建筑宏伟感与悲悯深度。\n\n全曲建立在一个不断重复的四小节低音和声骨架之上，在长达十余分钟的 64 次变奏中从庄严沉痛走向绚烂大调微光，最后又归于苍茫寂静；希拉里・哈恩极具雕塑感的纯净运弓与精确音准，让每一个复调声部都纤毫毕现。",
+      "listening_cue": "试着在最初几个小节记住那组沉稳下行的四小节低音轮廓，随后聆听它如何在激烈的双音与飞驰的琶音变奏中反复重生。"
+    }
+  ]
+}
