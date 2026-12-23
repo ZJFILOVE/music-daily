@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-22",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "梦一场",
+      "artist": "那英",
+      "album": "干脆",
+      "canonical_id": "那英::梦一场",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1482650144",
+        "song_id": "1482650144",
+        "storefront": "cn"
+      },
+      "analysis_summary": "那英 1999 年专辑《干脆》中的抒情瑰宝，由袁惟仁包办词曲。相比她更为大气澎湃的《征服》，《梦一场》在编曲与演绎上都走向了极致的克制、内敛与隽永。\n\n开篇仅以清澈干净的原声木吉他分解和弦陪伴那英近乎叹息的起音，中段适度融入柔和的大提琴长音与极轻的打击乐点缀；那英收起了高音区的强悍锋芒，用温厚而略带砂砾质感的嗓音轻声诉说，仿佛往事在冬夜壁炉旁缓缓飘散。",
+      "listening_cue": "细听木吉他换弦时的细微指尖摩擦声与近麦人声的亲密距离，体会大提琴低音线条如何悄悄把情绪拓宽。"
+    },
+    {
+      "position": 2,
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "album": "Beautiful Things - Single",
+      "canonical_id": "Benson Boone::Beautiful Things",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1724488124",
+        "song_id": "1724488124",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Benson Boone 2024 年横扫欧美各大流媒体榜单的爆发力单曲，以极其鲜明的“安静主歌—炸裂摇滚副歌”动态反差瞬间抓住全球听众耳朵。\n\n前段以干净的原声木吉他与略带沙哑诚恳的男声安静铺陈，仿佛深夜自语；进入副歌后鼓组重拍、厚实失真电吉他与撕裂感极强的高音真声齐齐爆发，将珍惜与恐惧交织的强烈情绪毫无保留地倾泻出来。",
+      "listening_cue": "感受主歌极简木吉他收束后骤然切入重型摇滚鼓组与失真吉他的巨大音量动态跨度，以及高音区的强劲穿透力。"
+    },
+    {
+      "position": 3,
+      "title": "Feel Good Inc. (feat. David Jolicoeur, Kelvin Mercer & Vincent Mason)",
+      "artist": "Gorillaz & De La Soul",
+      "album": "Demon Days",
+      "canonical_id": "Gorillaz & De La Soul::Feel Good Inc. (feat. David Jolicoeur, Kelvin Mercer & Vincent Mason)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/850571371",
+        "song_id": "850571371",
+        "storefront": "cn"
+      },
+      "analysis_summary": "虚拟乐队 Gorillaz 2005 年神专《Demon Days》的领军单曲，由 Damon Albarn 携手制作人 Danger Mouse 与传奇嘻哈组合 De La Soul 共同缔造，是 21 世纪跨界流行制作最具创造力的丰碑之一。\n\n标志性的开场是一阵癫狂笑声与极其上瘾的模糊贝斯（fuzz bass）固定低音线条，紧接着 De La Soul 极具弹性律动的说唱段落切入；直至副歌骤然切换为一片由原声木吉他扫弦与 Damon 飘渺失真假声构建的阳光乌托邦，反差感绝妙。",
+      "listening_cue": "重点对比主歌粗粝阴冷的贝斯律动与副歌陡然开阔温暖的原声木吉他音墙，体会两套截然不同空间感之间的无缝切换。"
+    },
+    {
+      "position": 4,
+      "title": "Somewhere Only We Know",
+      "artist": "Keane",
+      "album": "The Best of Keane",
+      "canonical_id": "Keane::Somewhere Only We Know",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440859675",
+        "song_id": "1440859675",
+        "storefront": "cn"
+      },
+      "analysis_summary": "英国钢琴摇滚乐队 Keane 2004 年出道即巅峰的代表作。作为一支早年没有常规吉他手的乐队，他们用经过精细效果器处理的立式钢琴与厚实贝斯，构建出极其宏阔而温暖的英伦声场。\n\n开场那串饱满、明亮且略带混响光泽的钢琴和弦几乎在两秒内就能唤起无限怀旧感，稳健推进的鼓点与 Tom Chaplin 清澈高亢、充满真诚穿透力的男高音层层叠加，将对过往与归属感的渴望唱进人心深处。",
+      "listening_cue": "细听贯穿全曲的钢琴和弦音色，它经过轻微的温暖过载与空间混响处理，恰如其分地填补了传统摇滚乐队电吉他的频段位置。"
+    },
+    {
+      "position": 5,
+      "title": "A Night In Tunisia",
+      "artist": "Dizzy Gillespie Big Band",
+      "album": "Birks Works:  The Verve Big-Band Sessions",
+      "canonical_id": "Dizzy Gillespie Big Band::A Night In Tunisia",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1427377238",
+        "song_id": "1427377238",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】比波普（Bebop）爵士奠基人之一 Dizzy Gillespie 最负盛名的代表作，1950 年代大乐队版将北非异域旋律色彩与美国大乐队狂飙的铜管火力熔于一炉，堪称爵士史上的炫技巅峰。\n\n招牌式的低音贝斯拉丁切分脉冲铺陈出充满神秘夜色的沙漠氛围，随后全铜管组如雷霆般炸开紧致复杂的齐奏，Dizzy 高亢炽热、弯弯曲曲的小号独奏凌驾其上，充满令人目不暇接的节奏活力。",
+      "listening_cue": "重点捕捉拉丁 Afro-Cuban 节奏基底与经典摇摆乐（swing）鼓点之间的灵活切换，以及铜管群爆发时的耀眼金属质感。"
+    }
+  ]
+}
