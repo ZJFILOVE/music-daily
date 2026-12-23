@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-21",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Haru Yo, Koi",
+      "artist": "松任谷由实",
+      "album": "Haru Yo, Koi - Single",
+      "canonical_id": "松任谷由实::Haru Yo, Koi",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1436012884",
+        "song_id": "1436012884",
+        "storefront": "cn"
+      },
+      "analysis_summary": "松任谷由实 1994 年创作并演唱的传世名曲《春よ、来い》（春天啊，快来吧），原本是 NHK 晨间剧主题曲，三十年来已成为日本流行音乐中最具集体温度与季节感的情感符号。\n\n前奏由晶莹清透的钢琴五声音阶动机缓缓落笔，瞬间勾勒出冬尽春来的微光意象；随后温暖厚实的弦乐群与细腻和声逐步涌入，松任谷由实不加雕饰、略带沧桑与母性包容感的嗓音稳稳撑起整首曲目的宽阔胸怀。",
+      "listening_cue": "留意前奏钢琴单音那组极具东方韵味的五声音阶旋律，以及副歌弦乐推起时如同融雪春风拂面般的温暖声场。"
+    },
+    {
+      "position": 2,
+      "title": "we can't be friends (wait for your love)",
+      "artist": "Ariana Grande",
+      "album": "eternal sunshine",
+      "canonical_id": "Ariana Grande::we can't be friends (wait for your love)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1725913689",
+        "song_id": "1725913689",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Ariana Grande 2024 年专辑《eternal sunshine》中的情绪巅峰单曲，与瑞典流行教父 Max Martin 再次联手打造出兼具 80 年代 Synth-Pop 晶莹质感与心碎叙事张力的杰作。\n\n整首歌由温暖跳动的模拟合成器脉冲、清脆鼓点与柔和的电子弦乐铺垫构成，刻意抑制了过度的炫技飙高音；Ariana 选择用更轻盈、更贴耳、略带颤抖的真假声交织演绎，让欢快律动与隐忍伤感形成令人久久难忘的反差。",
+      "listening_cue": "细听主歌阶段隐约浮现的弦乐拨弦与合成器气泡音效，感受副歌爆发时电子节拍如何温柔却坚定地托起情感重量。"
+    },
+    {
+      "position": 3,
+      "title": "Vienna",
+      "artist": "Billy Joel",
+      "album": "The Stranger",
+      "canonical_id": "Billy Joel::Vienna",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/158618071",
+        "song_id": "158618071",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Billy Joel 1977 年神专《The Stranger》中的深曲宝藏，尽管当年未作为主打单曲发行，却凭借超越时代的温柔智慧成为他最受年轻一代听众钟爱的代表作之一。\n\n编曲散发着浓郁的欧洲咖啡馆气质：温暖流畅的立式钢琴奠定基调，搭配克制温柔的鼓刷节奏与一缕如怀旧街景般的欧式手风琴点缀；Billy Joel 诚恳从容的叙述嗓音像一位老友隔桌轻声劝慰，提醒匆忙赶路的人放慢脚步。",
+      "listening_cue": "重点捕捉间奏阶段那段柔和优雅的手风琴独奏，它瞬间为纽约摇滚气质的钢琴谣曲披上了一层复古维也纳暮色。"
+    },
+    {
+      "position": 4,
+      "title": "Heart of Glass",
+      "artist": "Blondie",
+      "album": "Parallel Lines",
+      "canonical_id": "Blondie::Heart of Glass",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440930363",
+        "song_id": "1440930363",
+        "storefront": "cn"
+      },
+      "analysis_summary": "美国新浪潮乐队 Blondie 1978 年打破摇滚朋克与迪斯科舞池界限的划时代神曲，收录于经典专辑《Parallel Lines》。制作人 Mike Chapman 大胆引入早期 Roland 电子鼓机与合成器，彻底重塑了乐队声音。\n\n经典的开场是一段飘渺跳动的电子鼓机与迷幻合成器序列，随后紧致的贝斯脉冲与 Debbie Harry 冷艳疏离、宛如悬浮在霓虹之上的嗓音优雅切入；清脆的间奏过门与非对称 7/8 拍微妙切换，赋予整首歌超越普通舞曲的先锋酷感。",
+      "listening_cue": "留意歌曲中段间奏那几小节极为大胆的节拍转折（短暂切入奇拍后再滑回四四拍），以及 Debbie Harry 毫无烟火气的冷艳尾音。"
+    },
+    {
+      "position": 5,
+      "title": "Bumpin' On Sunset (Alternate Take)",
+      "artist": "Wes Montgomery",
+      "album": "Tequila (Expanded Edition)",
+      "canonical_id": "Wes Montgomery::Bumpin' On Sunset (Alternate Take)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1442282616",
+        "song_id": "1442282616",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】爵士吉他传奇 Wes Montgomery 1966 年录制的温润名作（Alternate Take）。Wes 从不使用拨片，仅凭右手大拇指拨弦，创造出爵士史上最圆润、最富丝绒光泽的电吉他音色。\n\n全曲在极其慵懒松弛的中速摇摆律动中缓缓展开，温暖柔和的弦乐铺底衬托着 Wes 招牌式的“八度音阶（octave playing）”即兴独奏——仿佛双倍丰满的夕阳余晖洒在公路上，既优雅高级又毫无聆听门槛。",
+      "listening_cue": "专注感受大拇指拨弦带来的圆润暖感（几乎没有拨片刮弦声），以及 Wes 在旋律高潮处精准流畅的八度双音推进。"
+    }
+  ]
+}
