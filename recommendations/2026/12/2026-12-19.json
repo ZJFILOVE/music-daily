@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-19",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "Lemon",
+      "artist": "米津玄师",
+      "album": "STRAY SHEEP",
+      "canonical_id": "米津玄师::Lemon",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1538265741",
+        "song_id": "1538265741",
+        "storefront": "cn"
+      },
+      "analysis_summary": "米津玄师 2018 年为日剧《非自然死亡》创作的主题曲，堪称近十年 J-Pop 最具时代穿透力的代表作。他把对失落与怀念的深沉体悟，巧妙包裹进兼具现代感与精致细节的流行框架之中。\n\n标志性的前奏由空灵扭曲的采样人声与晶莹钢琴声拉开序幕，随后切入细腻的电子鼓点、弹性低音与富有呼吸感的弦乐铺陈；米津玄师略带沙哑与颗粒感的低沉嗓音在副歌前陡然收束再骤然爆发，极具戏剧感染力。",
+      "listening_cue": "重点留意贯穿全曲那声神秘而克制的采样叹息声（“ウェッ”），感受它如何精准卡在节拍转折处托出微微酸涩的空间感。"
+    },
+    {
+      "position": 2,
+      "title": "That’s So True",
+      "artist": "Gracie Abrams",
+      "album": "The Secret of Us (Deluxe)",
+      "canonical_id": "Gracie Abrams::That’s So True",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1775581103",
+        "song_id": "1775581103",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Gracie Abrams 2024 年席卷欧美榜单的代表作，收录于专辑《The Secret of Us (Deluxe)》。这首由 Aaron Dessner 参与打造的流行佳作，完美融合了卧室民谣的坦诚私密感与极具推动力的现代流行副歌能量。\n\n全曲由急促清亮的原声木吉他扫弦与干净利落的套鼓驱动，几乎从头至尾保持着轻快而焦灼的向前冲劲；Gracie 贴近麦克风、略带呼吸颤动与口语节奏感的唱腔，让每一次副歌齐入都显得鲜活动人。",
+      "listening_cue": "细听原声吉他高频拨弦与电子合成器底层的无缝融合，以及桥段层层提速般的情绪堆积如何在最后一段副歌畅快释放。"
+    },
+    {
+      "position": 3,
+      "title": "Careless Whisper",
+      "artist": "GEORGE MICHAEL",
+      "album": "Ladies & Gentlemen",
+      "canonical_id": "GEORGE MICHAEL::Careless Whisper",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/429945616",
+        "song_id": "429945616",
+        "storefront": "cn"
+      },
+      "analysis_summary": "George Michael 1984 年横扫全球的成人抒情经典，也是 80 年代流行史上最著名的一段萨克斯风前奏所在地。看似极度流畅丝滑的商业情歌外壳之下，却承载着极其诚实而愧疚的情感自白。\n\n开场 Steve Gregory 吹奏的那段婉转悲怆却又丝滑性感的次中音萨克斯主题，几乎在第一秒就能唤起全时代的共同记忆；紧接着温暖饱满的电贝斯、轻柔切分鼓组与醇厚铜管垫音托起 George Michael 近乎无瑕的灵魂乐控制力。",
+      "listening_cue": "把注意力放在萨克斯独奏尾音的细微滑落与气息控制，以及 George Michael 在副歌长句中收放自如的丝绒般共鸣。"
+    },
+    {
+      "position": 4,
+      "title": "1901",
+      "artist": "Phoenix",
+      "album": "Wolfgang Amadeus Phoenix",
+      "canonical_id": "Phoenix::1901",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1771710539",
+        "song_id": "1771710539",
+        "storefront": "cn"
+      },
+      "analysis_summary": "法国凡尔赛独立摇滚乐队 Phoenix 2009 年神专《Wolfgang Amadeus Phoenix》中最具爆裂美感的流行圣歌。制作人 Philippe Zdar 为乐队注入了极度清澈明亮却又充满模拟压缩张力的法式电子光泽。\n\n招牌式的失真锯齿波合成器前奏与紧致跳跃的四四拍鼓点瞬间点亮空气，清亮高亢的电吉他分解和弦在左右声道不断呼应；Thomas Mars 轻盈优雅却咬字干脆的人声在疾驰的合成器洪流中游刃有余。",
+      "listening_cue": "留意副歌中合成器主音与密集军鼓之间的紧致瞬态响应，感受这首歌将独立摇滚吉他与法式电子舞曲融合得如此清爽。"
+    },
+    {
+      "position": 5,
+      "title": "Time",
+      "artist": "汉斯・季默",
+      "album": "Inception (Music from the Motion Picture)",
+      "canonical_id": "汉斯・季默::Time",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/380350246",
+        "song_id": "380350246",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】配乐大师汉斯・季默 2010 年为电影《盗梦空间》结尾创作的封神之作，也是极简和弦进行如何构建出排山倒海般情感浪潮的终极范本。\n\n整整四分半钟几乎完全建立在一组极简单的四和弦循环之上，开篇仅以孤独轻微的钢琴单音与暗流合成器低频起笔，随后大提琴、中提琴、失真电吉他与庞大铜管群一层层缓慢叠加至震耳欲聋的顶点，最后又在陡然静音中回归最初那一架寂寥的钢琴。",
+      "listening_cue": "戴上耳机完整聆听从第 1 分钟到第 3 分半钟的宏大渐强（crescendo），感受高潮骤停后单音钢琴落下的失重余韵。"
+    }
+  ]
+}
