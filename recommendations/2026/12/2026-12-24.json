@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-24",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "葡萄成熟时",
+      "artist": "陈奕迅",
+      "album": "U 87",
+      "canonical_id": "陈奕迅::葡萄成熟时",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1443375474",
+        "song_id": "1443375474",
+        "storefront": "cn"
+      },
+      "analysis_summary": "收录于陈奕迅 2005 年里程碑式粤语专辑《U 87》中的经典之作，由 Vincent Chow 作曲、Adrian Chan 编曲。整首作品以季节更迭与农作收成为隐喻，在岁末寒冬之际听来尤为契合，呈现出历经沉淀后的从容与释然。\n\n编曲以清澈温暖的木吉他分解和弦与柔和弦乐铺陈开来，中段缓缓加入的鼓组与电吉他将情绪稳步推向宽广的副歌；陈奕迅在主歌部分以近乎耳语的克制叙述口吻娓娓道来，到副歌则自然打开共鸣，声线厚实而充满包容感。",
+      "listening_cue": "留意主歌转入副歌时弦乐群与鼓点悄然托起声场的瞬间，以及陈奕迅在尾段收放自如的弱混声细节。"
+    },
+    {
+      "position": 2,
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "album": "HIT ME HARD AND SOFT",
+      "canonical_id": "Billie Eilish::BIRDS OF A FEATHER",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1739659142",
+        "song_id": "1739659142",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Billie Eilish 2024 年专辑《HIT ME HARD AND SOFT》中最具明亮流行质感与全球传唱度的代表作。她与兄长 Finneas 跳脱了早期阴郁极简的暗调电子框架，转向更具阳光律动与复古合成器色彩的独立流行表达。\n\n全曲由轻快弹跳的合成器贝斯线、清脆的电子鼓点与晶莹剔透的键盘琶音驱动，和声进行带着 80 年代新浪潮般的怀旧暖意；Billie Eilish 放弃了以往标志性的贴耳气声，在后半段罕见地亮出清澈高亢的真假声转换，将炽热情绪推向高潮。",
+      "listening_cue": "重点感受后半段副歌中 Billie Eilish 逐步攀升的假声高音，以及底层持续推进的贝斯脉冲所带来的轻盈飞翔感。"
+    },
+    {
+      "position": 3,
+      "title": "Juna",
+      "artist": "Clairo",
+      "album": "Charm",
+      "canonical_id": "Clairo::Juna",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1742301428",
+        "song_id": "1742301428",
+        "storefront": "cn"
+      },
+      "analysis_summary": "美国独立唱作人 Clairo 在 2024 年专辑《Charm》中交出的软摇滚与复古灵魂乐融合佳作。携手制作人 Leon Michels，整首歌采用模拟磁带录音质感，散发着 70 年代加州午后客厅般的松弛与亲密气息。\n\nWurlitzer 电钢琴的暖融音色、厚实慵懒的贝斯律动与细腻的刷鼓节奏共同织就了极具包裹感的基底，间奏与尾声适时穿插的柔和铜管乐句更添复古韵味；Clairo 轻柔、不加雕琢的贴耳嗓音在其中自在流动，显得既慵懒又诚挚。",
+      "listening_cue": "细听电钢琴与温润铜管声部在副歌缝隙间的呼应，体会模拟录音独有的温暖颗粒感与松弛呼吸感。"
+    },
+    {
+      "position": 4,
+      "title": "Purple Rain",
+      "artist": "Prince & The Revolution",
+      "album": "Purple Rain (Deluxe Expanded Edition) [2015 Paisley Park Remaster]",
+      "canonical_id": "Prince & The Revolution::Purple Rain",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1229320478",
+        "song_id": "1229320478",
+        "storefront": "cn"
+      },
+      "analysis_summary": "流行音乐史上难以逾越的跨界丰碑——Prince & The Revolution 1984 年同名电影与专辑的压轴史诗。它以宏大的歌剧式结构将流行摇滚、福音灵魂乐与 R&B 熔于一炉，即便经历四十余年依然保持着震撼人心的情感穿透力。\n\n开篇洁净清亮、带着微弱空间混响的电吉他分解和弦奠定了庄严氛围，随后稳健的鼓组、弦乐铺底与和声层层叠加；进入后半程，Prince 标志性的高音嘶喊与长达数分钟、如泣如诉的电吉他独奏交织升腾，最终在无伴奏弦乐与人声吟唱中归于宁静。",
+      "listening_cue": "耐心等待中后段电吉他独奏的渐进爆发，感受失真音色从克制泣诉到撕裂长空的完整情绪弧线。"
+    },
+    {
+      "position": 5,
+      "title": "My Funny Valentine",
+      "artist": "Chet Baker",
+      "album": "Chet Baker Sings",
+      "canonical_id": "Chet Baker::My Funny Valentine",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440865800",
+        "song_id": "1440865800",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】1954 年西海岸酷派爵士（Cool Jazz）的不朽经典，收录于小号手兼歌手 Chet Baker 的传奇专辑《Chet Baker Sings》。全曲仅以寥寥两分多钟的篇幅，便在冬夜的静谧空气里勾勒出极致的脆弱感与浪漫诗意。\n\n编配极度克制，几乎剥离了所有多余的装饰，仅由钢琴简洁的冷色调和弦、低音提琴沉稳的拨弦以及若隐若现的鼓刷轻拂构成空间感；Chet Baker 近乎中性、毫无炫技与颤音的纯净唱腔宛如深夜独白，每个字句的微小停顿都充满留白张力。",
+      "listening_cue": "闭上眼睛捕捉钢琴和弦与低音提琴之间的宽阔空气感，留意 Chet Baker 几乎不带振动、近乎透明的尾音处理。"
+    }
+  ]
+}
