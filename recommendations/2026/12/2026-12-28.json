@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-28",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "追",
+      "artist": "张国荣",
+      "album": "宠爱",
+      "canonical_id": "张国荣::追",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/160063866",
+        "song_id": "160063866",
+        "storefront": "cn"
+      },
+      "analysis_summary": "1994 年电影《金枝玉叶》主题曲，李迪文作曲、林夕填词，经张国荣深情诠释成为华语影史与粤语流行乐中最动人的告白情歌之一。",
+      "arrangement_and_timbre": "开篇由清澈钢琴与细腻弦乐缓缓铺陈出电影银幕般的抒情氛围，副歌处弦乐群与平稳鼓组适度展开，为张国荣醇厚温润且充满戏剧控制力的中音留出充足呼吸空间。",
+      "listening_cue": "留意张国荣唱出“这一生也在进取”时略带叹息般的换气细节，以及副歌推高时自然收放的胸声共鸣。"
+    },
+    {
+      "position": 2,
+      "title": "\"Heroes\" (2017 Remaster)",
+      "artist": "David Bowie",
+      "album": "\"Heroes\" (2017 Remaster)",
+      "canonical_id": "David Bowie::\"Heroes\" (2017 Remaster)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1347894092",
+        "song_id": "1347894092",
+        "storefront": "cn"
+      },
+      "analysis_summary": "David Bowie 与 Brian Eno 1977 年在柏林墙边汉莎录音室诞生的摇滚史诗，把冷战阴影下的渺小恋人唱成跨越时代、永不褪色的精神宣言。",
+      "arrangement_and_timbre": "Robert Fripp 持续鸣响、宛如长鸣号角般的电吉他反馈音墙构筑了举世无双的听觉地标；录音师 Tony Visconti 巧妙设置三支由近及远带噪声门控的话筒，让 Bowie 的嗓音从前段的低回克制一路爆裂至尾段的嘶吼狂喜。",
+      "listening_cue": "专注追踪 Bowie 人声混响在整首歌中的逐渐放大——当音量冲破远场话筒门限时，整间柏林大厅的空间感轰然扑面而来。"
+    },
+    {
+      "position": 3,
+      "title": "Slow Dancing in a Burning Room",
+      "artist": "John Mayer",
+      "album": "Continuum",
+      "canonical_id": "John Mayer::Slow Dancing in a Burning Room",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/184335793",
+        "song_id": "184335793",
+        "storefront": "cn"
+      },
+      "analysis_summary": "收录于 John Mayer 2006 年格莱美最佳流行专辑《Continuum》，是二十一世纪初将经典蓝调电吉他语汇与现代流行叙事结合得最为炉火纯青的代表作。",
+      "arrangement_and_timbre": "开篇那段带着微弱过载与弹簧混响的 Stratocaster 电吉他双音即兴奠定全曲基调，Steve Jordan 沉稳如钟表的鼓点与 Pino Palladino 浑厚精准的贝斯托起一片克制而滚烫的慢摇空间。",
+      "listening_cue": "细听前奏与尾奏电吉他推弦的微妙音色动态——同一把吉他仅靠拨弦力度变化就在清亮与哭泣般的微失真之间无缝游走。"
+    },
+    {
+      "position": 4,
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "album": "Short n' Sweet",
+      "canonical_id": "Sabrina Carpenter::Please Please Please",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1752214912",
+        "song_id": "1752214912",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Sabrina Carpenter 2024 年专辑《Short n' Sweet》中的冠军单曲，由 Jack Antonoff 操刀制作，以带点自嘲与黑色幽默的歌词包裹复古流行外壳，轻巧上耳又不失制作巧思。",
+      "arrangement_and_timbre": "融合 80 年代合成器波、轻度乡村滑棒吉他音色与迪斯科弦乐点缀，低音脉冲弹性十足；主歌略带戏剧化的轻声倾诉与副歌朗朗上口的跃动旋律形成明快反差。",
+      "listening_cue": "留意副歌背景里若隐若现的复古合成器琶音与清脆滑棒吉他点缀，体会现代流行制作对 80 年代音色的精巧化用。"
+    },
+    {
+      "position": 5,
+      "title": "Poinciana",
+      "artist": "艾哈迈德·贾马尔",
+      "album": "Poinciana",
+      "canonical_id": "艾哈迈德·贾马尔::Poinciana",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/198160922",
+        "song_id": "198160922",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】爵士钢琴宗师 Ahmad Jamal 1958 年芝加哥 Pershing Lounge 现场传奇名演，以举重若轻的“留白美学”彻底改写了后世爵士钢琴三重奏的声场观念。",
+      "arrangement_and_timbre": "鼓手 Vernel Fournier 独创的新奥尔良风味通鼓与军鼓连续律动贯穿全曲，低音提琴稳如磐石；Ahmad Jamal 绝不急于填满每个小节，反而以大片干净停顿与突然点亮的高音区和弦制造强烈张力。",
+      "listening_cue": "重点聆听鼓手在军鼓与通鼓间如流水般不停歇的切分节奏，以及钢琴每每在最意想不到的节拍空隙里轻轻落下的灵动乐句。"
+    }
+  ]
+}
