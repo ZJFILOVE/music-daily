@@ -2033,6 +2033,31 @@
     "Billie Eilish::BIRDS OF A FEATHER": 1,
     "Clairo::Juna": 1,
     "Prince & The Revolution::Purple Rain": 1,
-    "Chet Baker::My Funny Valentine": 1
+    "Chet Baker::My Funny Valentine": 1,
+    "孙燕姿::天黑黑": {
+      "first_recommended": "2026-12-25",
+      "last_recommended": "2026-12-25",
+      "count": 1
+    },
+    "Khruangbin::Time (You and I) [Live at Sydney Opera House]": {
+      "first_recommended": "2026-12-25",
+      "last_recommended": "2026-12-25",
+      "count": 1
+    },
+    "Fleetwood Mac::Landslide (Remastered)": {
+      "first_recommended": "2026-12-25",
+      "last_recommended": "2026-12-25",
+      "count": 1
+    },
+    "Utada::Automatic (Remastered 2014)": {
+      "first_recommended": "2026-12-25",
+      "last_recommended": "2026-12-25",
+      "count": 1
+    },
+    "Pat Metheny::Don't Know Why": {
+      "first_recommended": "2026-12-25",
+      "last_recommended": "2026-12-25",
+      "count": 1
+    }
   }
 }

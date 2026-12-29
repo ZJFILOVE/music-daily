@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-25",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "天黑黑",
+      "artist": "孙燕姿",
+      "album": "My Story (2006 新歌+精选)",
+      "canonical_id": "孙燕姿::天黑黑",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/280798622",
+        "song_id": "280798622",
+        "storefront": "cn"
+      },
+      "analysis_summary": "孙燕姿 2000 年出道即封神的代表作，将闽南童谣《天黑黑》的质朴旋律与现代抒情流行无缝缝合，把成长里的困惑、倔强与回望归途的心境写得真挚动人。",
+      "arrangement_and_timbre": "编曲以极具呼吸感的原声钢琴独奏开篇，主歌几乎剥离多余配器，突出孙燕姿略带颗粒感却清亮坦诚的嗓音；进入副歌后弦乐群与平稳鼓组渐次铺开，情绪层层推高却始终不显煽情浮夸。",
+      "listening_cue": "留意前奏钢琴单音切入人声的清澈留白，以及尾段回到闽南语童谣清唱时整首歌瞬间沉淀下来的温度。"
+    },
+    {
+      "position": 2,
+      "title": "Time (You and I) [Live at Sydney Opera House]",
+      "artist": "Khruangbin",
+      "album": "Live at Sydney Opera House",
+      "canonical_id": "Khruangbin::Time (You and I) [Live at Sydney Opera House]",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1709962145",
+        "song_id": "1709962145",
+        "storefront": "cn"
+      },
+      "analysis_summary": "休斯敦迷幻放克三人组 Khruangbin 在悉尼歌剧院录制的《Time (You and I)》现场版，以温暖轻盈的迪斯科放克律动赞美时间与相伴本身，极其契合冬日夜晚的松弛欢聚氛围。",
+      "arrangement_and_timbre": "Laura Lee 浑厚弹跳的贝斯脉冲与 DJ 精准极简的鼓组牢牢锁死律动核心，Mark Speer 清亮带弹簧混响的电吉他穿插出融合泰国放克、灵魂乐与中东音阶色彩的灵动乐句，悉尼歌剧院的自然大厅混响更为音色镀上一层温暖光泽。",
+      "listening_cue": "重点感受现场录音里贝斯低频与大厅空间的弹性呼吸，以及中后段电吉他与全场掌声律动融为一体的松弛推进。"
+    },
+    {
+      "position": 3,
+      "title": "Landslide (Remastered)",
+      "artist": "Fleetwood Mac",
+      "album": "Fleetwood Mac (Deluxe)",
+      "canonical_id": "Fleetwood Mac::Landslide (Remastered)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1308648844",
+        "song_id": "1308648844",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Stevie Nicks 1975 年在落基山脉雪景中写就的经典民谣，以克制而深沉的笔触面对时间流逝与人生转折，在岁末重听总能带来一种清醒而温柔的慰藉。",
+      "arrangement_and_timbre": "全曲以 Lindsey Buckingham 极为精致流畅的木吉他指弹分解和弦为骨架，几乎没有鼓组介入，仅靠木吉他泛音与人声叠录撑起开阔而亲密的声学空间。",
+      "listening_cue": "细听中段原声木吉他独奏如何在温润低音托底上勾勒出清澈旋律线，以及 Stevie Nicks 尾音里特有的沙哑颤动。"
+    },
+    {
+      "position": 4,
+      "title": "Automatic (Remastered 2014)",
+      "artist": "Utada",
+      "album": "First Love (Remastered 2014)",
+      "canonical_id": "Utada::Automatic (Remastered 2014)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440763351",
+        "song_id": "1440763351",
+        "storefront": "cn"
+      },
+      "analysis_summary": "宇多田光 15 岁出道便震撼日本乐坛的里程碑单曲，将美式 90 年代末 R&B 律动与日语母语韵律自然嫁接，彻底改写了世纪之交亚洲流行音乐的听觉审美。",
+      "arrangement_and_timbre": "松弛摇摆的中速 R&B 鼓组搭配温润的电钢琴和弦、清脆吉他切音与细腻和声铺底，重制版进一步理顺了低频弹性与人声层次，即便近三十年后听来依旧摩登耐听。",
+      "listening_cue": "捕捉副歌进入时贝斯与鼓点制造的轻盈切分摇摆感，以及宇多田光极具欧美灵魂乐韵味的尾音滑音处理。"
+    },
+    {
+      "position": 5,
+      "title": "Don't Know Why",
+      "artist": "Pat Metheny",
+      "album": "One Quiet Night",
+      "canonical_id": "Pat Metheny::Don't Know Why",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1861838852",
+        "song_id": "1861838852",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】格莱美最佳新世纪专辑《One Quiet Night》中的爵士独奏名篇——Pat Metheny 在冬夜家中用一把特调中低音木吉他重新诠释 Norah Jones 经典旋律，呈现出比原唱更内省、更温暖的器乐诗意。",
+      "arrangement_and_timbre": "全曲摒弃任何伴奏乐器与繁复效果器，仅由单把中低音原声木吉他（baritone acoustic guitar）以极为松弛的自由速度（rubato）完成低音行走、和弦内声部与歌唱性主旋律的三线并进，箱体共鸣醇厚如大提琴。",
+      "listening_cue": "建议在安静环境里轻声聆听低音弦浑厚绵长的木质共鸣，以及 Metheny 指尖滑过琴弦时保留下来的细微摩擦呼吸声。"
+    }
+  ]
+}
