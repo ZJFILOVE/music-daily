@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-27",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "达尔文",
+      "artist": "蔡健雅",
+      "album": "Goodbye & Hello",
+      "canonical_id": "蔡健雅::达尔文",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/672617601",
+        "song_id": "672617601",
+        "storefront": "cn"
+      },
+      "analysis_summary": "蔡健雅 2007 年专辑《Goodbye & Hello》中的知性流行经典，小寒以进化论“适者生存”作隐喻，冷静而诚实地剖析感情里的试错与自我蜕变。",
+      "arrangement_and_timbre": "编曲以温润的民谣木吉他扫弦打底，辅以克制的弦乐四重奏与轻缓鼓组逐步抬升层次；蔡健雅带着微醺磁性的中低音区极具叙事说服力，在副歌处自然释放情感张力。",
+      "listening_cue": "留意间奏与后段副歌里大提琴与木吉他相互交织的暖色厚度，以及主歌收尾时恰到好处的气声停顿。"
+    },
+    {
+      "position": 2,
+      "title": "Reckoner",
+      "artist": "Radiohead",
+      "album": "In Rainbows",
+      "canonical_id": "Radiohead::Reckoner",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1109715309",
+        "song_id": "1109715309",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Radiohead 2007 年经典专辑《In Rainbows》的灵魂中轴，也是乐队将复杂节奏设计与极致抒情旋律融合得最为浑然天成的代表作之一。",
+      "arrangement_and_timbre": "贯穿全曲的细碎沙锤、清脆镲片与切分鼓组像细雨般密织出立体声场，电吉他反复勾勒简约而迷人的和声动机；Thom Yorke 飘逸凄美的假声在中段和声与弦乐涌入时豁然开朗。",
+      "listening_cue": "重点聆听两分半钟左右全曲骤然抽空、仅剩空灵和声与温暖弦乐缓慢升起的那段“黄金分割”转折。"
+    },
+    {
+      "position": 3,
+      "title": "What's Going On (The Detroit Mix)",
+      "artist": "Marvin Gaye",
+      "album": "What's Going On: The Detroit Mix",
+      "canonical_id": "Marvin Gaye::What's Going On (The Detroit Mix)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1547897657",
+        "song_id": "1547897657",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Marvin Gaye 1971 年划时代灵魂乐名曲的原始底特律混音版，以温柔恳切而非愤怒嘶喊的口吻追问战争、贫困与撕裂，奠定了概念专辑时代黑人音乐的艺术高度。",
+      "arrangement_and_timbre": "开场人群寒暄与萨克斯即兴自然过渡到 James Jamerson 流淌灵动的传奇贝斯线，搭配丝滑弦乐群、非洲手鼓与 Marvin Gaye 多轨叠录的灵动和声，底特律原始混音版保留了更粗粝鲜活的模拟冲击力。",
+      "listening_cue": "紧跟底层 James Jamerson 如歌般游走的贝斯旋律，感受底特律混音版里更贴近现场的打击乐与人声颗粒感。"
+    },
+    {
+      "position": 4,
+      "title": "Kirari",
+      "artist": "藤井风",
+      "album": "Kirari - Single",
+      "canonical_id": "藤井风::Kirari",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1564752145",
+        "song_id": "1564752145",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本新生代全才音乐人藤井风 2021 年大热单曲，将精致的 City Pop 和声色彩、四拍迪斯科浩室律动与轻盈爵士钢琴质感熔于一炉，自带冬日阳光穿云而出的爽朗感。",
+      "arrangement_and_timbre": "紧致弹跳的合成器贝斯与干脆的四拍鼓点驱动全曲高速前行，明亮键盘琶音与铜管点缀恰到好处；藤井风在低沉慵懒的叙事腔与清亮副歌间切换自如，丝毫不显拥挤。",
+      "listening_cue": "感受前奏节拍一落即起的疾驰感，以及副歌结尾利落的钢琴和弦收束与和声留白。"
+    },
+    {
+      "position": 5,
+      "title": "The Girl from Ipanema (feat. Astrud Gilberto & Antônio Carlos Jobim) [Single Version]",
+      "artist": "Stan Getz & João Gilberto",
+      "album": "Getz/Gilberto (Expanded Edition)",
+      "canonical_id": "Stan Getz & João Gilberto::The Girl from Ipanema (feat. Astrud Gilberto & Antônio Carlos Jobim) [Single Version]",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1469581442",
+        "song_id": "1469581442",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】1963 年录制的 Bossa Nova 全球名片，汇集萨克斯大师 Stan Getz、巴西吉他诗人 João Gilberto 与 Astrud Gilberto 质朴清澈的英文吟唱，把里约海岸的微风永久封存进黑胶纹路。",
+      "arrangement_and_timbre": "João Gilberto 标志性的尼龙弦吉他切分扫弦构成全曲最核心的摇摆脉搏，低音提琴与鼓刷轻若羽毛；Stan Getz 丝绒般温暖微哑的次中音萨克斯独奏在人声之后优雅接棒。",
+      "listening_cue": "细听 Astrud Gilberto 毫无修饰、略带羞涩的平直唱腔与 Stan Getz 萨克斯温润气息之间的绝妙质感反差。"
+    }
+  ]
+}
