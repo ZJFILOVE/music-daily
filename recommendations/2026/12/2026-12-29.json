@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-29",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "鱼",
+      "artist": "陈绮贞",
+      "album": "太阳",
+      "canonical_id": "陈绮贞::鱼",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/815493337",
+        "song_id": "815493337",
+        "storefront": "cn"
+      },
+      "analysis_summary": "收录于陈绮贞 2009 年概念专辑《太阳》，以“带不走的鱼与记忆”为意象，从极度脆弱的私语逐步推升为荡气回肠的管弦摇滚宣言，是华语独立音乐极具辨识度的经典。",
+      "arrangement_and_timbre": "前半段仅以轻缓吉他与稀疏贝斯贴身伴奏，衬出陈绮贞清冽细腻的气声叙述；中后段弦乐群、失真电吉他与强力鼓组层层叠加，完成从微光到潮涌的宏大情绪弧线。",
+      "listening_cue": "捕捉中段鼓组正式进入前那一瞬间的张力蓄势，以及尾段弦乐与人声交织冲顶后的骤然收束。"
+    },
+    {
+      "position": 2,
+      "title": "My Love Mine All Mine",
+      "artist": "Mitski",
+      "album": "The Land Is Inhospitable and So Are We",
+      "canonical_id": "Mitski::My Love Mine All Mine",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1697335814",
+        "song_id": "1697335814",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Mitski 2023 年专辑《The Land Is Inhospitable and So Are We》中最具传世气质的抒情小品，短短两分多钟却以极为纯粹的“把爱托付给月亮”的意象打动了全球听众。",
+      "arrangement_and_timbre": "舒缓摇曳的三拍华尔兹律动搭配温暖复古的踏板钢吉他（pedal steel）、模拟键盘与轻柔和声，整首歌像老式胶片电影结尾字幕升起时泛着微黄光晕的配乐。",
+      "listening_cue": "细听贯穿全曲的踏板钢吉他柔和滑音如何像月光一样包裹住人声，营造出既孤寂又无比安定的怀抱感。"
+    },
+    {
+      "position": 3,
+      "title": "Marigold",
+      "artist": "爱缪",
+      "album": "Momentary Sixth Sense",
+      "canonical_id": "爱缪::Marigold",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1446781787",
+        "song_id": "1446781787",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本唱作人爱缪（Aimyon）2018 年奠定国民度与音乐辨识度的代表作，用直白坦荡的青春叙事与抓耳的民谣摇滚旋律，将万寿菊盛开的怀旧午后刻画得历历在目。",
+      "arrangement_and_timbre": "清脆有力的木吉他扫弦直截了当推开序幕，随后充满活力的贝斯线、利落鼓组与点睛电吉他音色自然汇入；爱缪略带中性的浑厚中音区让整首副歌洋溢着真诚而不矫饰的感染力。",
+      "listening_cue": "留意主歌木吉他节奏收紧过渡到副歌全面打开的那一下推进感，以及结尾弦乐与乐队齐奏带来的温暖余晖。"
+    },
+    {
+      "position": 4,
+      "title": "披星戴月的想你",
+      "artist": "告五人",
+      "album": "我肯定在几百年前就说过爱你",
+      "canonical_id": "告五人::披星戴月的想你",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1546062815",
+        "song_id": "1546062815",
+        "storefront": "cn"
+      },
+      "analysis_summary": "告五人 2019 年首张专辑中的标志性金曲，把都市夜色里漫长而克制的思念写进朗朗上口却极具层次的旋律，是近年华语独立乐团最具跨圈感染力的现场大合唱曲目之一。",
+      "arrangement_and_timbre": "前奏清亮舒缓的电吉他分解和弦与男女双主唱错落呼应营造出深夜微凉氛围，随着合成器音墙、强劲鼓点与电吉他扫弦逐轮加码，情绪在反复咏唱的副歌里彻底绽放。",
+      "listening_cue": "感受前半段克制独白与后半段男女声交叠、全乐队爆发之间的巨大动态反差，体会现场感十足的情绪释放。"
+    },
+    {
+      "position": 5,
+      "title": "saman",
+      "artist": "奥拉佛・阿纳尔德斯",
+      "album": "re:member",
+      "canonical_id": "奥拉佛・阿纳尔德斯::saman",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1390704156",
+        "song_id": "1390704156",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】冰岛新古典作曲家 Ólafur Arnalds 2018 年专辑《re:member》中的极简钢琴名篇（冰岛语 saman 意为“在一起”），用不足两分半钟的温柔旋律抚平年末一切浮躁。",
+      "arrangement_and_timbre": "采用在琴弦与琴槌间夹入毛毡的毡音钢琴（felt piano）近距离拾音，甚至忠实保留了琴键机械起落与踏板轻响的物理细节，音色如羊毛毯般柔软温厚、极具亲密感。",
+      "listening_cue": "建议戴上耳机调至适中音量，捕捉钢琴击弦之外那些细微的机械呼吸声与和弦余振在静谧空气中慢慢消散的瞬间。"
+    }
+  ]
+}
