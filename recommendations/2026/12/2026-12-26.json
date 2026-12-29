@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-26",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "爱爱爱",
+      "artist": "方大同",
+      "album": "爱爱爱",
+      "canonical_id": "方大同::爱爱爱",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/220365871",
+        "song_id": "220365871",
+        "storefront": "cn"
+      },
+      "analysis_summary": "方大同 2006 年同名专辑点题之作，将地道美式 Neo-Soul 律动与周耀辉极具画面感的中文词作融为一体，是华语 R&B 史上兼具艺术完成度与传唱度的标杆。",
+      "arrangement_and_timbre": "复古干爽的军鼓与踩镲切分搭起轻盈骨架，温暖的电钢琴、灵魂乐木吉他扫弦与方大同层层叠录的丝滑和声交错推进，副歌节拍微滞后带来的摇摆感令人欲罢不能。",
+      "listening_cue": "留意每段副歌人声和声叠入瞬间的丝滑质感，以及贝斯线条在主副歌衔接处的巧妙游走。"
+    },
+    {
+      "position": 2,
+      "title": "Digital Love",
+      "artist": "Daft Punk",
+      "album": "Discovery",
+      "canonical_id": "Daft Punk::Digital Love",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/697195633",
+        "song_id": "697195633",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Daft Punk 2001 年殿堂级电子专辑《Discovery》中最具浪漫少年气的曲目之一，把 70 年代放克采样、声码器人声与宏大摇滚键盘独奏编织成一场闪闪发光的白日梦。",
+      "arrangement_and_timbre": "在极具弹性的四拍舞曲脉冲和标志性清脆采样循环之上，声码器处理后的温柔人声营造出略带疏离的未来怀旧感，后半段陡然切入的长篇电吉他式合成器独奏直接点燃情绪。",
+      "listening_cue": "重点等待三分钟后渐次推高的合成器独奏段落，体会电子节拍突然绽放出经典前卫摇滚能量时的畅快转折。"
+    },
+    {
+      "position": 3,
+      "title": "Smooth Operator (Single Version)",
+      "artist": "Sade",
+      "album": "The Best of Sade",
+      "canonical_id": "Sade::Smooth Operator (Single Version)",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/604770244",
+        "song_id": "604770244",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Sade 1984 年享誉全球的都会轻爵士灵魂乐名曲，用极度克制、优雅而不动声色的叙事姿态刻画冷峻都市情场，四十年来始终是高级质感流行乐的代名词。",
+      "arrangement_and_timbre": "轻柔摇曳的拉丁打击乐、厚实绵延的贝斯低音线与如丝绸般顺滑的萨克斯独奏共同撑起夜间酒廊般的声场；Sade 低沉慵懒、几乎毫不费力的声线稳稳居于声场中心。",
+      "listening_cue": "细品萨克斯间奏与康加鼓轻拍交织出的夜间呼吸感，以及 Sade 咬字间从容不迫的节奏留白。"
+    },
+    {
+      "position": 4,
+      "title": "Ribs",
+      "artist": "Lorde",
+      "album": "Pure Heroine",
+      "canonical_id": "Lorde::Ribs",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1440818666",
+        "song_id": "1440818666",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Lorde 16 岁时收录于《Pure Heroine》的乐迷私藏神曲，用极简却精准的笔触写尽青春尾声对衰老与孤独的隐秘恐慌，成为 Z 世代独立流行最具共鸣的情感坐标。",
+      "arrangement_and_timbre": "开篇由低频深沉、缓缓脉冲呼吸般的合成器音垫和远景人声回响铺开，随后极简而坚定的低音鼓稳步推进，整首歌像深夜高速路上的车灯一样不断积蓄情绪张力。",
+      "listening_cue": "感受前奏近一分钟纯合成器脉冲逐步堆叠出的沉浸空间，以及副歌人声陡然贴近耳畔时的情绪宣泄。"
+    },
+    {
+      "position": 5,
+      "title": "Goldberg Variations, BWV 988 (1981 Recording): Aria",
+      "artist": "格伦・古尔德",
+      "album": "Bach: Goldberg Variations, BWV 988 (The 1955 & 1981 Recordings)",
+      "canonical_id": "格伦・古尔德::Goldberg Variations, BWV 988 (1981 Recording): Aria",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/594521736",
+        "song_id": "594521736",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】格伦·古尔德 1981 年晚年重录的巴赫《哥德堡变奏曲》开篇咏叹调。相较于他 1955 年惊世骇俗的疾速青春版，1981 年版放慢了速度，呈现出近乎建筑般的沉静与通透。",
+      "arrangement_and_timbre": "极度清晰、粒粒分明的非连音触键让巴赫三声部对位线条纤毫毕现，几乎不依赖延音踏板制造模糊混响，每一个装饰音的时值与呼吸都经过严密而克制的雕塑。",
+      "listening_cue": "静心聆听低音声部沉稳的步行低音与高音声部精致装饰音之间的清晰分离，甚至还能隐约捕捉到古尔德标志性的低声哼鸣。"
+    }
+  ]
+}
