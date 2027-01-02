@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-31",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "夜曲",
+      "artist": "周杰伦",
+      "album": "11月的萧邦",
+      "canonical_id": "周杰伦::夜曲",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/536009642",
+        "song_id": "536009642",
+        "storefront": "cn"
+      },
+      "analysis_summary": "周杰伦 2005 年专辑《11月的萧邦》开篇神作，将古典浪漫派钢琴语汇、深沉吉他分解与流畅中文饶舌融为一体，在悲怆叙事与极致流行旋律之间取得了华语乐坛罕见的高峰平衡。",
+      "arrangement_and_timbre": "开篇原声吉他与大提琴铺出阴雨夜色，随后清冷流动的钢琴独奏与节制嘻哈鼓点切入，间奏穿插宛如肖邦夜曲般的古典钢琴华彩，整首编曲冷峻优雅、层层紧扣。",
+      "listening_cue": "细听前奏吉他进入人声前那一拍清脆利落的切分衔接，以及间奏古典钢琴独白与弦乐暗流交织的画面感。"
+    },
+    {
+      "position": 2,
+      "title": "Wake Up",
+      "artist": "Arcade Fire",
+      "album": "Funeral",
+      "canonical_id": "Arcade Fire::Wake Up",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1249418625",
+        "song_id": "1249418625",
+        "storefront": "cn"
+      },
+      "analysis_summary": "加拿大独立摇滚名团 Arcade Fire 2004 年首专《Funeral》中最具史诗气魄的代表作，从无歌词的宏大集体咏唱起步，将成长的失落与不屈燃成足以照亮整座体育场的跨年圣歌。",
+      "arrangement_and_timbre": "十二弦吉他、宏亮弦乐群、厚重行军式鼓点与乐队全员齐声高喊的“Ohhh”构成排山倒海的管弦摇滚声浪，后半段陡然降速切换为舒缓温暖的摇摆尾奏，收放极见章法。",
+      "listening_cue": "等待后半段大约 3 分 30 秒处节奏骤然放慢、木吉他与手风琴温柔托出新一段抒情旋律的精彩变奏。"
+    },
+    {
+      "position": 3,
+      "title": "白日",
+      "artist": "King Gnu",
+      "album": "白日 - Single",
+      "canonical_id": "King Gnu::白日",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1536027148",
+        "song_id": "1536027148",
+        "storefront": "cn"
+      },
+      "analysis_summary": "日本鬼才乐团 King Gnu 2019 年的现象级代表作，以“冬日积雪覆盖过往伤痕”为意象，在极高的演唱难度与精准戏剧张力之间展现了当代 J-Rock 的顶尖制作水准。",
+      "arrangement_and_timbre": "开篇由井口理极其清澈飘渺的假声清唱直接破冰，紧接着常田大希粗粝沙哑的男声、干脆强劲的切分鼓组与华丽钢琴爵士和声逐层撞击，把流行旋律与实验摇滚编排无缝咬合。",
+      "listening_cue": "捕捉开场清唱刚落、贝斯与架子鼓瞬间炸裂切入的强对比，以及双主唱声线在副歌交错叠加的饱满层次。"
+    },
+    {
+      "position": 4,
+      "title": "(Sittin' On) The Dock of the Bay",
+      "artist": "Otis Redding",
+      "album": "Dock of the Bay - Single",
+      "canonical_id": "Otis Redding::(Sittin' On) The Dock of the Bay",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1351270598",
+        "song_id": "1351270598",
+        "storefront": "cn"
+      },
+      "analysis_summary": "灵魂乐传奇 Otis Redding 于 1967 年底录制的传世绝唱，一改他往日炽烈奔放的南部灵魂乐风格，以海湾码头上静观潮起潮落的淡然心境写就流行音乐史上最松弛迷人的慢歌之一。",
+      "arrangement_and_timbre": "轻柔拍岸的海浪与海鸥环境声拉开帷幕，搭配 Steve Cropper 极其克制温暖的电吉他拨弦、舒缓贝斯律动与恰到好处的铜管点缀，整体音色通透自然、毫无多余修饰。",
+      "listening_cue": "享受尾段那段即兴却成为永恒经典的悠闲口哨声，感受它在清澈吉他和弦与浪潮声中缓缓淡出的余韵。"
+    },
+    {
+      "position": 5,
+      "title": "Energy flow",
+      "artist": "坂本龙一",
+      "album": "BTTB - 20th Anniversary Edition",
+      "canonical_id": "坂本龙一::Energy flow",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1717831052",
+        "song_id": "1717831052",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】坂本龙一 1998 年专辑《BTTB》中家喻户晓的疗愈钢琴名作，创作初衷正是抚慰现代生活深处的疲惫与紧绷，极适合在岁末零点前让思绪彻底沉淀。",
+      "arrangement_and_timbre": "完全回归纯原声三角钢琴独奏，左手轻柔而富有呼吸感地铺开分解和弦，右手在清澈中音区缓缓落下带九音与挂留色彩的抒情旋律，踏板延音饱满而不浑浊。",
+      "listening_cue": "调轻音量静听每一个低音和弦释放后的自然共鸣尾音，体会乐句之间刻意留出的静默空白如何带走焦虑。"
+    }
+  ]
+}
