@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2027-01-02",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "说谎",
+      "artist": "林宥嘉",
+      "album": "感官/世界",
+      "canonical_id": "林宥嘉::说谎",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/547173705",
+        "song_id": "547173705",
+        "storefront": "cn"
+      },
+      "analysis_summary": "林宥嘉 2009 年专辑《感官/世界》的经典代表作，以反话连篇的克制第一人称独白写透自尊与失落，编曲与演绎都极度讲究留白与克制，堪称新世纪华语抒情曲标杆。",
+      "arrangement_and_timbre": "开篇仅以稀疏克制的钢琴音符伴随林宥嘉极具颗粒感与叙事张力的中低音娓娓道来，副歌弦乐群与清亮鼓组渐次推起，却始终保留着“强作镇定”的微妙克制。",
+      "listening_cue": "细听第一段主歌到副歌转折处人声由近乎耳语变为饱满胸声的微妙气息控制，以及尾句“祝你做个幸福的新娘”后弦乐轻柔收束的余韵。"
+    },
+    {
+      "position": 2,
+      "title": "Archie, Marry Me",
+      "artist": "Alvvays",
+      "album": "Alvvays",
+      "canonical_id": "Alvvays::Archie, Marry Me",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1651310198",
+        "song_id": "1651310198",
+        "storefront": "cn"
+      },
+      "analysis_summary": "加拿大独立流行乐队 Alvvays 2014 年同名首专的成名金曲，将 1980 年代 Jangle Pop 清脆吉他与现代 Dream Pop 朦胧混响巧妙融合，甜美旋律里透着一股率性机智的独立态度。",
+      "arrangement_and_timbre": "充满海洋阳光感的混响电吉他扫弦、简洁有力的复古鼓组与轻盈合成器衬垫撑起通透音墙，主唱 Molly Rankin 清亮略带微凉质感的声线让整首副歌极具漂浮感与记忆点。",
+      "listening_cue": "捕捉副歌那句“Hey, hey, marry me, Archie”响起时吉他混响与和声齐齐铺开的开阔感，以及结尾渐强又轻盈落幕的吉他尾奏。"
+    },
+    {
+      "position": 3,
+      "title": "Burgundy Red",
+      "artist": "落日飞车",
+      "album": "JINJI KIKKO - Single",
+      "canonical_id": "落日飞车::Burgundy Red",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1753222325",
+        "song_id": "1753222325",
+        "storefront": "cn"
+      },
+      "analysis_summary": "台北独立乐团落日飞车 2016 年经典 EP《JINJI KIKKO》中迷人至极的蓝调灵魂摇滚曲目，精准捕捉了八十年代浪漫合成器流行与热带微醺夜色的迷幻气质。",
+      "arrangement_and_timbre": "松弛摇曳的中速鼓点、温润浑厚的复古电贝斯、如丝绒般铺开的合成器键盘与点睛电吉他滑音织出酒红色般的复古暖调，国国慵懒迷离的英文唱腔与之天衣无缝。",
+      "listening_cue": "感受后半段电吉他与萨克斯/合成器氛围缓缓漫延时的微醺律动，极适合周六傍晚调暗灯光静静聆听。"
+    },
+    {
+      "position": 4,
+      "title": "Alright",
+      "artist": "Kendrick Lamar",
+      "album": "Alright - Single",
+      "canonical_id": "Kendrick Lamar::Alright",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1445043133",
+        "song_id": "1445043133",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Kendrick Lamar 2015 年普利策前夕神专《To Pimp a Butterfly》的核心曲目，由 Pharrell Williams 参与制作，把当代爵士、放克与极高密度的社会叙事锻造成一首充满尊严与希望的时代战歌。",
+      "arrangement_and_timbre": "清脆凌厉的萨克斯即兴华彩（Terrace Martin 吹奏）、极富弹性的低音鼓与贝斯律动交错推进，衬托 Kendrick Lamar 精准如打击乐般的多变节奏切分与高张力声线层次。",
+      "listening_cue": "留意前奏自由爵士萨克斯瞬间切入紧密嘻哈律动的高能切换，以及副歌齐声呼应的强韧节奏律动。"
+    },
+    {
+      "position": 5,
+      "title": "Place to Be",
+      "artist": "Hiromi",
+      "album": "Place to Be",
+      "canonical_id": "Hiromi::Place to Be",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/355285678",
+        "song_id": "355285678",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】日本爵士钢琴家上原广美（Hiromi）2009 年同名纯钢琴独奏专辑的核心标题曲，记录她环游世界巡演途中对“归属之地”的明亮抒怀，兼具惊人技巧与纯粹喜悦。",
+      "arrangement_and_timbre": "仅凭一台原声三角钢琴，左手如贝斯手兼鼓手般打出极其稳健又富摇摆感的复节奏低音律动，右手则在高音区飞速编织出融合古典颗粒感与现代爵士即兴火花的灿烂乐句。",
+      "listening_cue": "重点追踪中段她不断变换拍号与力度层级、仿佛双手各自化身为不同乐器展开热烈对话的高能即兴段落。"
+    }
+  ]
+}
