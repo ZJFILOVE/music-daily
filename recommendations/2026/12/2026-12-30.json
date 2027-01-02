@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2026-12-30",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "大风吹",
+      "artist": "草东没有派对",
+      "album": "丑奴儿",
+      "canonical_id": "草东没有派对::大风吹",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1676735991",
+        "song_id": "1676735991",
+        "storefront": "cn"
+      },
+      "analysis_summary": "草东没有派对 2016 年金曲奖大放异彩的首张专辑《丑奴儿》代表作，以童年“大风吹”游戏隐喻荒诞失衡的世代处境，短短三分钟凝聚了华语独立摇滚极罕见的爆发力与克制感。",
+      "arrangement_and_timbre": "干脆利落的失真吉他切分音与紧绷贝斯线交替推进，主歌近乎冷漠的克制念唱与副歌陡然撕裂的嘶吼形成凌厉反差，鼓组踩镲与底鼓把节奏压得紧凑而不拖泥带水。",
+      "listening_cue": "留心前半段克制吉他律动与后半段全乐队骤然推满失真音墙的那一下情绪崩塌，以及尾段戛然而止的干脆收束。"
+    },
+    {
+      "position": 2,
+      "title": "Back To Black",
+      "artist": "Amy Winehouse",
+      "album": "Back To Black",
+      "canonical_id": "Amy Winehouse::Back To Black",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1422677785",
+        "song_id": "1422677785",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Amy Winehouse 2006 年同名神专的核心标题曲，在制作人 Mark Ronson 操刀下将 1960 年代“音墙（Wall of Sound）”复古灵魂乐美学注入毫不妥协的当代心碎告白，是二十一世纪最具辨识度的经典灵魂单曲之一。",
+      "arrangement_and_timbre": "厚重回响的钢琴低音和弦、沉稳的铃鼓与管弦铜管织体构成阴郁而庄严的葬礼进行曲质感，衬托 Amy Winehouse 略带沙哑、气息深沉且充满爵士弹性拖拍的女中音。",
+      "listening_cue": "注意副歌结尾处低沉和声一遍遍叠唱“black”时，钢琴重音与复古单声道混响共同营造出的窒息戏剧张力。"
+    },
+    {
+      "position": 3,
+      "title": "orion",
+      "artist": "米津玄师",
+      "album": "orion - Single",
+      "canonical_id": "米津玄师::orion",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1537279277",
+        "song_id": "1537279277",
+        "storefront": "cn"
+      },
+      "analysis_summary": "米津玄师 2017 年为动画《三月的狮子》创作的片尾曲，把冬夜里仰望猎户座的孤独与微弱羁绊写进极富现代电子质感的流行旋律，展现了他将艺术实验与大众共鸣无缝融合的创作功力。",
+      "arrangement_and_timbre": "全曲以沉稳而富冲击力的低频电子鼓点打底，叠加晶莹闪烁的琶音合成器、宽广人声和声与中后段涌入的弦乐纹理，营造出既冷冽辽阔又温暖包覆的声场空间。",
+      "listening_cue": "细听主歌极简脉冲节奏在进入副歌瞬间豁然撑开的立体空间感，以及米津玄师假声切换时细腻克制的情感颤动。"
+    },
+    {
+      "position": 4,
+      "title": "Helplessness Blues",
+      "artist": "Fleet Foxes",
+      "album": "Helplessness Blues",
+      "canonical_id": "Fleet Foxes::Helplessness Blues",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/425059583",
+        "song_id": "425059583",
+        "storefront": "cn"
+      },
+      "analysis_summary": "美国独立民谣乐队 Fleet Foxes 2011 年同名专辑标题曲，以工匠般的木吉他编配与教堂般宏阔的多声部人声和声，精准写下年轻一代在“想成为独特雪花”与“甘当运转齿轮”之间的存在主义摇摆。",
+      "arrangement_and_timbre": "十二弦木吉他清亮丰盈的扫弦、温暖的立式贝斯、曼陀林与层层叠叠的室内合唱织就饱满复古的七十年代民谣摇滚质地；后半段节奏猛然加速转入激昂宣泄，再落回温柔尾声。",
+      "listening_cue": "重点感受约 2 分 50 秒之后速度骤然提速、人声与打击乐合力冲向高潮的那段华丽结构转折。"
+    },
+    {
+      "position": 5,
+      "title": "Comptine d'un autre été, l'après-midi",
+      "artist": "杨・提尔森",
+      "album": "Le Fabuleux destin d'Amélie Poulain (Bande originale du film)",
+      "canonical_id": "杨・提尔森::Comptine d'un autre été, l'après-midi",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1575400467",
+        "song_id": "1575400467",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】法国作曲家杨・提尔森 2001 年电影《天使爱美丽》原声带中最深入人心的独奏钢琴名篇，用极简却充满呼吸感的旋律线条勾勒出巴黎夏末午后转瞬即逝的温柔怅惘。",
+      "arrangement_and_timbre": "左手自始至终保持稳健如钟摆般的四和弦分解琶音（Em–G–Bm–D），右手则在极简框架上由稀疏单音逐步发展出灵动十六分音符跑动与晶莹高音区回响，音色干净透明。",
+      "listening_cue": "留意右手旋律从沉思低回突然跃升至高音区快速流动的那一瞬间，体会微小的节奏弹性（rubato）赋予极简和弦的生命力。"
+    }
+  ]
+}
