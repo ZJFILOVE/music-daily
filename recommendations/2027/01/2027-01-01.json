@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "provider": "apple_music",
+  "date": "2027-01-01",
+  "tracks": [
+    {
+      "position": 1,
+      "title": "彼个所在",
+      "artist": "魏如萱",
+      "album": "藏着并不等于遗忘",
+      "canonical_id": "魏如萱::彼个所在",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1487934122",
+        "song_id": "1487934122",
+        "storefront": "cn"
+      },
+      "analysis_summary": "魏如萱 2019 年金曲奖封后之作《藏着并不等于遗忘》中最打动人心的抒情压轴，以日常细碎的问候向远行亲人寄托思念，温柔克制却直击人心最柔软处。",
+      "arrangement_and_timbre": "开篇以清透温暖的钢琴与细腻原声吉他轻声铺垫，随后大提琴与宽广弦乐温柔托起副歌情绪；魏如萱如耳畔私语般的气声吐字与中后段真挚舒展的胸声切换极为动人。",
+      "listening_cue": "留心副歌里闽南语与粤语/英语日常问候语自然穿插时的咬字温度，以及弦乐渐强后重新回归极简钢琴的温柔余白。"
+    },
+    {
+      "position": 2,
+      "title": "Someday",
+      "artist": "The Strokes",
+      "album": "Is This It",
+      "canonical_id": "The Strokes::Someday",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/266376993",
+        "song_id": "266376993",
+        "storefront": "cn"
+      },
+      "analysis_summary": "美国独立摇滚先驱 The Strokes 2001 年划时代首专《Is This It》中的标志性名曲，用极简却百听不厌的复古旋律把“怀念旧日却欣然前行”的轻盈感写得淋漓尽致。",
+      "arrangement_and_timbre": "两把清脆干爽的电吉他如齿轮般精准交织出标志性前奏旋律，搭配紧凑复古的干鼓音色、跳跃贝斯线与 Julian Casablancas 略带电话滤波质感的慵懒声线，洋溢着纽约下东区的明快阳光。",
+      "listening_cue": "捕捉双吉他声部在主歌与副歌之间默契错位咬合的精妙编排，以及结尾毫不拖沓、清脆收尾的潇洒律动。"
+    },
+    {
+      "position": 3,
+      "title": "Koi",
+      "artist": "星野源",
+      "album": "Koi - EP",
+      "canonical_id": "星野源::Koi",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1156375396",
+        "song_id": "1156375396",
+        "storefront": "cn"
+      },
+      "analysis_summary": "星野源 2016 年红遍亚洲的国民级流行代表作，表面是轻快洋溢的新年喜气舞曲，内里却藏着极高明的灵魂乐、摩城节奏与日本传统二胡/弦乐编排功底。",
+      "arrangement_and_timbre": "清脆抓耳的二胡式高音旋律线条开场即抓住注意力，紧接着极富弹性的贝斯线、马林巴木琴、明快弦乐群与手拍节奏层层叠加，全曲能量充沛却丝毫不显吵闹。",
+      "listening_cue": "留意间奏中木琴、弦乐与贝斯低音切分默契接力的精巧编曲细节，感受顶级 J-Pop 制作对律动密度的绝佳拿捏。"
+    },
+    {
+      "position": 4,
+      "title": "Harmony Hall",
+      "artist": "Vampire Weekend",
+      "album": "Father of the Bride (Deluxe)",
+      "canonical_id": "Vampire Weekend::Harmony Hall",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1499165197",
+        "song_id": "1499165197",
+        "storefront": "cn"
+      },
+      "analysis_summary": "Vampire Weekend 2019 年回归专辑《Father of the Bride》的先行主打，将明媚阳光的民谣吉他与清醒克制的时代省思融于一体，是新年清晨提神醒脑的绝佳曲目。",
+      "arrangement_and_timbre": "灵动奔涌的双木吉他快速分解琶音贯穿全曲，中段无缝滑入充满复古英伦舞曲色彩的滚石式摇摆钢琴与温暖福音合唱，音色阳光透亮、细节极其丰沛。",
+      "listening_cue": "重点聆听大约 2 分 15 秒处清脆明快的摇摆钢琴突然跃出并与木吉他交相辉映的那段令人嘴角上扬的乐器对话。"
+    },
+    {
+      "position": 5,
+      "title": "Cello Suite No. 1 in G Major, BWV 1007: II. Allemande",
+      "artist": "马友友",
+      "album": "Six Evolutions - Bach: Cello Suites",
+      "canonical_id": "马友友::Cello Suite No. 1 in G Major, BWV 1007: II. Allemande",
+      "apple_music": {
+        "url": "https://music.apple.com/cn/song/1398581235",
+        "song_id": "1398581235",
+        "storefront": "cn"
+      },
+      "analysis_summary": "【Wildcard】大提琴大师马友友 2018 年第三次灌录巴赫无伴奏大提琴组曲（《Six Evolutions》）中的 G 大调第一组曲阿勒芒德舞曲，历经数十载沉淀后的演绎从容通透、满含生命智慧。",
+      "arrangement_and_timbre": "纯无伴奏独奏大提琴自然大厅拾音，没有一丝多余伴奏，全靠弓毛与琴弦摩擦的丰富泛音、低音和弦的厚实支撑以及连绵不断如流水般的十六分音符复调线条支撑整座声学殿堂。",
+      "listening_cue": "闭眼细听马友友在乐句转折处极细微的呼吸换气与低音弦余振，感受单件乐器如何独自织出多声部对话的立体空间。"
+    }
+  ]
+}
